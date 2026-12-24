@@ -1,0 +1,331 @@
+{
+  "instance_id": "t0p75_b1p5_m3_n10_r3",
+  "source_split": "development",
+  "num_jobs": 10,
+  "partition": "search",
+  "source_sha256": "dbcc2f77e1fc2f9ac7cc8c4b3b2d2a9bbdba0d02361ef4180857559f7675431f",
+  "base_seed": 20261224,
+  "median_eligible_processing_duration": 28.5,
+  "insertion_horizon": 463,
+  "severity_multipliers": {
+    "low": 0.25,
+    "moderate": 0.5,
+    "high": 1.0
+  },
+  "scenario_count": 7,
+  "scenarios": [
+    {
+      "scenario_id": "nominal",
+      "severity": "nominal",
+      "draw": 0,
+      "seed": null,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 45,
+              "duration": 42
+            },
+            {
+              "start": 64,
+              "end": 96,
+              "duration": 32
+            },
+            {
+              "start": 98,
+              "end": 127,
+              "duration": 29
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 130,
+              "duration": 105
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_low_01",
+      "severity": "low",
+      "draw": 1,
+      "seed": 17691500413053989057,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 45,
+              "duration": 42
+            },
+            {
+              "start": 64,
+              "end": 96,
+              "duration": 32
+            },
+            {
+              "start": 98,
+              "end": 127,
+              "duration": 29
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 137.125,
+              "duration": 112.125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_low_02",
+      "severity": "low",
+      "draw": 2,
+      "seed": 2216663208778256746,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 45,
+              "duration": 42
+            },
+            {
+              "start": 64,
+              "end": 96,
+              "duration": 32
+            },
+            {
+              "start": 98,
+              "end": 134.125,
+              "duration": 36.125
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 130,
+              "duration": 105
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_moderate_01",
+      "severity": "moderate",
+      "draw": 1,
+      "seed": 150785239524497641,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 45,
+              "duration": 42
+            },
+            {
+              "start": 64,
+              "end": 127,
+              "duration": 63
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 280.46671665840057,
+              "end": 294.71671665840057,
+              "duration": 14.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 144.25,
+              "duration": 119.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_moderate_02",
+      "severity": "moderate",
+      "draw": 2,
+      "seed": 5039634090868200794,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 59.25,
+              "duration": 56.25
+            },
+            {
+              "start": 64,
+              "end": 96,
+              "duration": 32
+            },
+            {
+              "start": 98,
+              "end": 127,
+              "duration": 29
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 450.7748112256341,
+              "end": 465.0248112256341,
+              "duration": 14.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 144.25,
+              "duration": 119.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_high_01",
+      "severity": "high",
+      "draw": 1,
+      "seed": 2746620150161886866,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 45,
+              "duration": 42
+            },
+            {
+              "start": 64,
+              "end": 127,
+              "duration": 63
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 437.02758752422346,
+              "end": 465.52758752422346,
+              "duration": 28.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 158.5,
+              "duration": 133.5
+            },
+            {
+              "start": 342.5150835363714,
+              "end": 371.0150835363714,
+              "duration": 28.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_high_02",
+      "severity": "high",
+      "draw": 2,
+      "seed": 15193752028808665813,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 96,
+              "duration": 93
+            },
+            {
+              "start": 98,
+              "end": 127,
+              "duration": 29
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 364.80507880673974,
+              "end": 393.30507880673974,
+              "duration": 28.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 25,
+              "end": 158.5,
+              "duration": 133.5
+            },
+            {
+              "start": 209.44277970972797,
+              "end": 237.94277970972797,
+              "duration": 28.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2026 @@
+{
+  "instance_id": "t0p25_b2_m3_n10_r2",
+  "source_split": "development",
+  "num_jobs": 10,
+  "partition": "stress",
+  "source_sha256": "a1a26f7a0260bc557596fbef4044f01a06ae47e3caf7f8d3d8ace97076a63d95",
+  "base_seed": 20261224,
+  "median_eligible_processing_duration": 46.0,
+  "insertion_horizon": 584,
+  "severity_multipliers": {
+    "low": 0.25,
+    "moderate": 0.5,
+    "high": 1.0
+  },
+  "scenario_count": 31,
+  "scenarios": [
+    {
+      "scenario_id": "nominal",
+      "severity": "nominal",
+      "draw": 0,
+      "seed": null,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_01",
+      "severity": "low",
+      "draw": 1,
+      "seed": 16474806965474026278,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 100.5,
+              "duration": 97.5
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_02",
+      "severity": "low",
+      "draw": 2,
+      "seed": 8833465087655810299,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 179.5,
+              "duration": 86.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_03",
+      "severity": "low",
+      "draw": 3,
+      "seed": 12351276240847469575,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 79,
+              "duration": 36
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_04",
+      "severity": "low",
+      "draw": 4,
+      "seed": 5188475511081764664,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 100.5,
+              "duration": 97.5
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_05",
+      "severity": "low",
+      "draw": 5,
+      "seed": 17925617558730478813,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 100.5,
+              "duration": 97.5
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_06",
+      "severity": "low",
+      "draw": 6,
+      "seed": 16764071410875586133,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 179.5,
+              "duration": 86.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_07",
+      "severity": "low",
+      "draw": 7,
+      "seed": 4374272719701719485,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 174.5,
+              "duration": 29.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_08",
+      "severity": "low",
+      "draw": 8,
+      "seed": 8857990630403909499,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 38.5,
+              "duration": 27.5
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_09",
+      "severity": "low",
+      "draw": 9,
+      "seed": 13540367497259290883,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 38.5,
+              "duration": 27.5
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_low_10",
+      "severity": "low",
+      "draw": 10,
+      "seed": 5559105689693697448,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 174.5,
+              "duration": 29.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_01",
+      "severity": "moderate",
+      "draw": 1,
+      "seed": 16748548330488045183,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 163,
+              "duration": 38
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 50.0,
+              "duration": 39.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 112.0,
+              "duration": 109.0
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_02",
+      "severity": "moderate",
+      "draw": 2,
+      "seed": 10046967750763559985,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 102.0,
+              "duration": 46.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 50.0,
+              "duration": 39.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_03",
+      "severity": "moderate",
+      "draw": 3,
+      "seed": 8853135692737231182,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 186.0,
+              "duration": 41.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 50.0,
+              "duration": 39.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 112.0,
+              "duration": 109.0
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_04",
+      "severity": "moderate",
+      "draw": 4,
+      "seed": 17409664002047346616,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 79,
+              "duration": 36
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_05",
+      "severity": "moderate",
+      "draw": 5,
+      "seed": 6510474944127479191,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 79,
+              "duration": 36
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_06",
+      "severity": "moderate",
+      "draw": 6,
+      "seed": 886070194947940651,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 163,
+              "duration": 38
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_07",
+      "severity": "moderate",
+      "draw": 7,
+      "seed": 3765162757547320093,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 102.0,
+              "duration": 46.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_08",
+      "severity": "moderate",
+      "draw": 8,
+      "seed": 15504156884555720582,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 79,
+              "duration": 36
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 174.0,
+              "duration": 44.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_09",
+      "severity": "moderate",
+      "draw": 9,
+      "seed": 1749766365955170140,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 79,
+              "duration": 36
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 191.0,
+              "duration": 98.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 151.0,
+              "duration": 33.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_moderate_10",
+      "severity": "moderate",
+      "draw": 10,
+      "seed": 7959668627389790146,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 102.0,
+              "duration": 46.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 50.0,
+              "duration": 39.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 112.0,
+              "duration": 109.0
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 151,
+              "duration": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_01",
+      "severity": "high",
+      "draw": 1,
+      "seed": 5945066348459126739,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 94.0,
+              "duration": 51.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 197.0,
+              "duration": 67.0
+            },
+            {
+              "start": 383.59513890638664,
+              "end": 429.59513890638664,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_02",
+      "severity": "high",
+      "draw": 2,
+      "seed": 783418867826297450,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 133,
+              "duration": 77
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 214.0,
+              "duration": 121.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 151,
+              "duration": 148
+            },
+            {
+              "start": 446.33100985856913,
+              "end": 492.33100985856913,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_03",
+      "severity": "high",
+      "draw": 3,
+      "seed": 11387988998692642505,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 179.0,
+              "duration": 54.0
+            },
+            {
+              "start": 389.49767675965575,
+              "end": 435.49767675965575,
+              "duration": 46.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 151,
+              "duration": 148
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_04",
+      "severity": "high",
+      "draw": 4,
+      "seed": 12365027490168041804,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 179.0,
+              "duration": 54.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 214.0,
+              "duration": 121.0
+            },
+            {
+              "start": 233.63693656621575,
+              "end": 279.63693656621575,
+              "duration": 46.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 174.0,
+              "duration": 56.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_05",
+      "severity": "high",
+      "draw": 5,
+      "seed": 13899473008179176254,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 94.0,
+              "duration": 51.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 214.0,
+              "duration": 121.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 197.0,
+              "duration": 67.0
+            },
+            {
+              "start": 273.51398279601955,
+              "end": 319.51398279601955,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_06",
+      "severity": "high",
+      "draw": 6,
+      "seed": 184121788114594224,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 179.0,
+              "duration": 54.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 151,
+              "duration": 148
+            },
+            {
+              "start": 322.07566552194834,
+              "end": 368.07566552194834,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_07",
+      "severity": "high",
+      "draw": 7,
+      "seed": 4510976702497728308,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 179.0,
+              "duration": 54.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 128,
+              "duration": 10
+            },
+            {
+              "start": 130,
+              "end": 197.0,
+              "duration": 67.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_08",
+      "severity": "high",
+      "draw": 8,
+      "seed": 1532217627676349189,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 94.0,
+              "duration": 51.0
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 174.0,
+              "duration": 56.0
+            },
+            {
+              "start": 452.19456422380495,
+              "end": 498.19456422380495,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_09",
+      "severity": "high",
+      "draw": 9,
+      "seed": 11246984619864557923,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 79,
+              "duration": 23
+            },
+            {
+              "start": 125,
+              "end": 133,
+              "duration": 8
+            },
+            {
+              "start": 145,
+              "end": 209.0,
+              "duration": 64.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 73.0,
+              "duration": 62.0
+            },
+            {
+              "start": 93,
+              "end": 168,
+              "duration": 75
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 151,
+              "duration": 148
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "stress_high_10",
+      "severity": "high",
+      "draw": 10,
+      "seed": 18138186981557405347,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 43,
+              "end": 48,
+              "duration": 5
+            },
+            {
+              "start": 56,
+              "end": 133,
+              "duration": 77
+            },
+            {
+              "start": 145,
+              "end": 163,
+              "duration": 18
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 11,
+              "end": 27,
+              "duration": 16
+            },
+            {
+              "start": 93,
+              "end": 214.0,
+              "duration": 121.0
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 3,
+              "end": 89,
+              "duration": 86
+            },
+            {
+              "start": 118,
+              "end": 174.0,
+              "duration": 56.0
+            },
+            {
+              "start": 537.2579510177321,
+              "end": 583.2579510177321,
+              "duration": 46.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

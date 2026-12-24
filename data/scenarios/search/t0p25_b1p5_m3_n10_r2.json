@@ -1,0 +1,264 @@
+{
+  "instance_id": "t0p25_b1p5_m3_n10_r2",
+  "source_split": "evaluation",
+  "num_jobs": 10,
+  "partition": "search",
+  "source_sha256": "bc2d5a6102cf0e9d6f80934daec6d97589a5136da1960a4111ccb723abb4987b",
+  "base_seed": 20261224,
+  "median_eligible_processing_duration": 40.5,
+  "insertion_horizon": 500,
+  "severity_multipliers": {
+    "low": 0.25,
+    "moderate": 0.5,
+    "high": 1.0
+  },
+  "scenario_count": 7,
+  "scenarios": [
+    {
+      "scenario_id": "nominal",
+      "severity": "nominal",
+      "draw": 0,
+      "seed": null,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 44,
+              "duration": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_low_01",
+      "severity": "low",
+      "draw": 1,
+      "seed": 5956152374468046065,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 181.40588069030278,
+              "end": 191.53088069030278,
+              "duration": 10.125
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 44,
+              "duration": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_low_02",
+      "severity": "low",
+      "draw": 2,
+      "seed": 15068253168466704864,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": []
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 54.125,
+              "duration": 21.125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_moderate_01",
+      "severity": "moderate",
+      "draw": 1,
+      "seed": 10598761498853703654,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 69.15472816819907,
+              "end": 89.40472816819907,
+              "duration": 20.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 70.5224247056176,
+              "end": 90.7724247056176,
+              "duration": 20.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 64.25,
+              "duration": 31.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_moderate_02",
+      "severity": "moderate",
+      "draw": 2,
+      "seed": 3125624850993815049,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 469.36562498862247,
+              "end": 489.61562498862247,
+              "duration": 20.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 238.62285534565592,
+              "end": 258.8728553456559,
+              "duration": 20.25
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 64.25,
+              "duration": 31.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_high_01",
+      "severity": "high",
+      "draw": 1,
+      "seed": 458991121786278181,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 254.7231196237148,
+              "end": 295.2231196237148,
+              "duration": 40.5
+            },
+            {
+              "start": 445.2063761809403,
+              "end": 485.7063761809403,
+              "duration": 40.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 346.40040941792137,
+              "end": 386.90040941792137,
+              "duration": 40.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 84.5,
+              "duration": 51.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "search_high_02",
+      "severity": "high",
+      "draw": 2,
+      "seed": 17650207120615853092,
+      "machines": [
+        {
+          "machine_id": "M1",
+          "unavailable_intervals": [
+            {
+              "start": 307.01435034064855,
+              "end": 347.51435034064855,
+              "duration": 40.5
+            },
+            {
+              "start": 377.0349887821839,
+              "end": 417.5349887821839,
+              "duration": 40.5
+            }
+          ]
+        },
+        {
+          "machine_id": "M2",
+          "unavailable_intervals": [
+            {
+              "start": 229.53223929866752,
+              "end": 270.0322392986675,
+              "duration": 40.49999999999997
+            }
+          ]
+        },
+        {
+          "machine_id": "M3",
+          "unavailable_intervals": [
+            {
+              "start": 33,
+              "end": 84.5,
+              "duration": 51.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "job_size": 10,
+  "instances": 36,
+  "source_splits": {
+    "development": 22,
+    "evaluation": 7,
+    "validation": 7
+  },
+  "base_seed": 20261224,
+  "search_calendars": 252,
+  "search_modified_calendars": 216,
+  "stress_calendars": 1116,
+  "stress_modified_calendars": 1080,
+  "distinct_modified_draw_seeds": 1296,
+  "stress_draws_matching_a_search_calendar_by_chance": 121,
+  "validation": "Passed: valid merged intervals, nominal coverage, unique seeds and scenario counts.",
+  "note": "Synthetic disruption assumptions, not observed breakdowns. Load search only during optimisation; stress only after search results are frozen. Independently drawn calendars can coincide."
+}
