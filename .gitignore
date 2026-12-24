@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.venv-1/
 .pytest_cache/
 .coverage
 # Local settings and secrets
@@ -15,3 +16,4 @@ results/*
 !results/.gitkeep
 # Local archives
 *.zip
+data/raw/*.zip

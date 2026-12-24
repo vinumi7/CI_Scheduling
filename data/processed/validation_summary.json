@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "8e66aa484f7cbeb6d5ee584437f0ddb069f75d7d245ae8eb774e73a9dc85fb4b",
+  "instances": 108,
+  "job_rows": 3240,
+  "machine_rows": 324,
+  "retained_downtime_intervals": 638,
+  "instances_by_size": {
+    "10": 36,
+    "30": 36,
+    "50": 36
+  },
+  "splits_by_size": {
+    "10": {
+      "development": 22,
+      "evaluation": 7,
+      "validation": 7
+    },
+    "30": {
+      "development": 22,
+      "validation": 7,
+      "evaluation": 7
+    },
+    "50": {
+      "evaluation": 7,
+      "development": 22,
+      "validation": 7
+    }
+  },
+  "validation": "All selected source job and machine files parsed; original four-machine counts and duration arithmetic checked; no overlaps; all selected instances passed.",
+  "scope": "Derived instances, not original benchmark results; no synthetic processing times or disruption scenarios generated."
+}

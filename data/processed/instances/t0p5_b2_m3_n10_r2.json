@@ -1,0 +1,261 @@
+{
+  "instance_id": "t0p5_b2_m3_n10_r2",
+  "theta": 0.5,
+  "beta": 2.0,
+  "replicate": 2,
+  "split": "development",
+  "num_jobs": 10,
+  "num_machines": 3,
+  "jobs": [
+    {
+      "job_id": "J01",
+      "processing_time": 47,
+      "release_time": 38,
+      "due_date": 100,
+      "weight": 2,
+      "processing_times": {
+        "M1": 47,
+        "M2": 47,
+        "M3": 47
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J02",
+      "processing_time": 52,
+      "release_time": 44,
+      "due_date": 106,
+      "weight": 8,
+      "processing_times": {
+        "M1": 52,
+        "M2": 52,
+        "M3": 52
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J03",
+      "processing_time": 62,
+      "release_time": 31,
+      "due_date": 145,
+      "weight": 8,
+      "processing_times": {
+        "M1": 62,
+        "M2": 62,
+        "M3": 62
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J04",
+      "processing_time": 27,
+      "release_time": 11,
+      "due_date": 59,
+      "weight": 1,
+      "processing_times": {
+        "M1": 27,
+        "M2": 27,
+        "M3": 27
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J05",
+      "processing_time": 83,
+      "release_time": 41,
+      "due_date": 125,
+      "weight": 2,
+      "processing_times": {
+        "M1": 83,
+        "M2": 83,
+        "M3": 83
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J06",
+      "processing_time": 12,
+      "release_time": 37,
+      "due_date": 58,
+      "weight": 5,
+      "processing_times": {
+        "M1": 12,
+        "M2": 12,
+        "M3": 12
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J07",
+      "processing_time": 43,
+      "release_time": 10,
+      "due_date": 88,
+      "weight": 7,
+      "processing_times": {
+        "M1": 43,
+        "M2": 43,
+        "M3": 43
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J08",
+      "processing_time": 27,
+      "release_time": 48,
+      "due_date": 77,
+      "weight": 9,
+      "processing_times": {
+        "M1": 27,
+        "M2": 27,
+        "M3": 27
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J09",
+      "processing_time": 90,
+      "release_time": 43,
+      "due_date": 200,
+      "weight": 7,
+      "processing_times": {
+        "M1": 90,
+        "M2": 90,
+        "M3": 90
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "job_id": "J10",
+      "processing_time": 64,
+      "release_time": 33,
+      "due_date": 97,
+      "weight": 2,
+      "processing_times": {
+        "M1": 64,
+        "M2": 64,
+        "M3": 64
+      },
+      "eligible_machines": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "machines": [
+    {
+      "machine_id": "M1",
+      "unavailable_intervals": [
+        {
+          "start": 11,
+          "end": 12,
+          "duration": 1
+        },
+        {
+          "start": 23,
+          "end": 37,
+          "duration": 14
+        },
+        {
+          "start": 44,
+          "end": 98,
+          "duration": 54
+        },
+        {
+          "start": 117,
+          "end": 122,
+          "duration": 5
+        }
+      ]
+    },
+    {
+      "machine_id": "M2",
+      "unavailable_intervals": [
+        {
+          "start": 33,
+          "end": 74,
+          "duration": 41
+        },
+        {
+          "start": 77,
+          "end": 114,
+          "duration": 37
+        }
+      ]
+    },
+    {
+      "machine_id": "M3",
+      "unavailable_intervals": [
+        {
+          "start": 34,
+          "end": 73,
+          "duration": 39
+        },
+        {
+          "start": 107,
+          "end": 144,
+          "duration": 37
+        },
+        {
+          "start": 149,
+          "end": 155,
+          "duration": 6
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "dataset": "Xu (2025), Instance data and solution details, V2",
+    "doi": "10.17632/7stfkg3fvg.2",
+    "license": "CC BY 4.0",
+    "job_file": "Instance data and solution details/Instance data/θ=0.5, β=2/job_information_4_10_2.xlsx",
+    "calendar_file": "Instance data and solution details/Instance data/θ=0.5, β=2/unavalibilitytime_4_10_2.xlsx",
+    "job_sha256": "cbcd8b2278f36369d2e68a9c836ae8f5768de843f7297e0d1c232d1e6a25398d",
+    "calendar_sha256": "7c60095aea7cb55345cb17b24bb5bf55775e8b7fac3f22083f00ccfc36696f67",
+    "source_machine_count": 4,
+    "retained_machines": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "removed_machine": "M4",
+    "processing_time_model": "identical parallel machines; one original duration per job repeated across retained machines",
+    "eligibility_assumption": "all retained machines eligible"
+  }
+}
