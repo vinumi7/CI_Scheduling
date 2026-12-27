@@ -41,7 +41,12 @@ def order_crossover(a, b, rng: Random):
 
 
 def breed(a: Chromosome, b: Chromosome, instance: Instance, rng: Random,
-          crossover=0.90, swap=0.20):
+          crossover=0.90, swap=0.20, mutation_rate=None):
+    """Mutation rate is the per-job machine reassignment probability."""
+    if mutation_rate is None:
+        mutation_rate = 1 / len(instance.jobs)
+    if not all(0 <= p <= 1 for p in (crossover, swap, mutation_rate)):
+        raise ValueError("Genetic probabilities must lie in [0, 1]")
     if rng.random() < crossover:
         order = list(order_crossover(a.order, b.order, rng))
         machines = [rng.choice((x, y)) for x, y in zip(a.machines, b.machines)]
@@ -51,7 +56,7 @@ def breed(a: Chromosome, b: Chromosome, instance: Instance, rng: Random,
         i, j = rng.sample(range(len(order)), 2)
         order[i], order[j] = order[j], order[i]
     for i, job in enumerate(instance.jobs):
-        if rng.random() < 1 / len(instance.jobs):
+        if rng.random() < mutation_rate:
             alternatives = [m for m in MACHINES if m in job.processing and m != machines[i]]
             if alternatives:
                 machines[i] = rng.choice(alternatives)
