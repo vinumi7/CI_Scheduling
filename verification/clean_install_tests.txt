@@ -1,0 +1,44 @@
+test_all_ten_job_development_instances (test_benchmark.BenchmarkTests.test_all_ten_job_development_instances) ... ok
+test_analytic_objectives (test_benchmark.BenchmarkTests.test_analytic_objectives) ... ok
+test_dimensions (test_benchmark.BenchmarkTests.test_dimensions) ... ok
+test_hand_calculated_tail (test_benchmark.BenchmarkTests.test_hand_calculated_tail) ... ok
+test_loader_rejects_bad_factor_and_hash (test_benchmark.BenchmarkTests.test_loader_rejects_bad_factor_and_hash) ... ok
+test_mean_and_tail (test_benchmark.BenchmarkTests.test_mean_and_tail) ... ok
+test_scenario_processing_applied (test_benchmark.BenchmarkTests.test_scenario_processing_applied) ... ok
+test_synthetic_90_scenario_final_fitness_guard (test_benchmark.BenchmarkTests.test_synthetic_90_scenario_final_fitness_guard) ... ok
+test_validator_rejects_corruption (test_benchmark.BenchmarkTests.test_validator_rejects_corruption) ... ok
+test_comparison_scope (test_dashboard.DashboardTests.test_comparison_scope) ... ok
+test_frozen_replay (test_dashboard.DashboardTests.test_frozen_replay) ... ok
+test_selection (test_dashboard.DashboardTests.test_selection) ... ok
+test_synthetic_end_to_end (test_final.FinalTests.test_synthetic_end_to_end) ... ok
+test_task_counts (test_final.FinalTests.test_task_counts) ... ok
+test_validation_freeze_integrity_synthetic_scores (test_final.FinalTests.test_validation_freeze_integrity_synthetic_scores) ... ok
+test_features (test_hybrid.HybridTests.test_features) ... ok
+test_selection_quota (test_hybrid.HybridTests.test_selection_quota) ... ok
+test_warmup_budget_and_predictions (test_hybrid.HybridTests.test_warmup_budget_and_predictions) ... ok
+test_common_bounds_and_dispatch (test_metrics.MetricsTests.test_common_bounds_and_dispatch) ... ok
+test_duplicates_and_dominated (test_metrics.MetricsTests.test_duplicates_and_dominated) ... ok
+test_overlapping_boxes (test_metrics.MetricsTests.test_overlapping_boxes) ... ok
+test_single_box (test_metrics.MetricsTests.test_single_box) ... ok
+test_budget_uniqueness_and_reproducibility (test_nsga2.NSGA2Tests.test_budget_uniqueness_and_reproducibility) ... ok
+test_dominance_and_fronts (test_nsga2.NSGA2Tests.test_dominance_and_fronts) ... ok
+test_equivalent_queue_signatures (test_nsga2.NSGA2Tests.test_equivalent_queue_signatures) ... ok
+test_genetic_operators (test_nsga2.NSGA2Tests.test_genetic_operators) ... ok
+test_mutation_parameter (test_nsga2.NSGA2Tests.test_mutation_parameter) ... ok
+test_random_search_reproducibility_and_budget (test_nsga2.NSGA2Tests.test_random_search_reproducibility_and_budget) ... ok
+test_time_limit (test_nsga2.NSGA2Tests.test_time_limit) ... ok
+test_boundary_contact (test_starter.StarterTests.test_boundary_contact) ... ok
+test_demo_feasible (test_starter.StarterTests.test_demo_feasible) ... ok
+test_downtime_example (test_starter.StarterTests.test_downtime_example) ... ok
+test_duplicate_job (test_starter.StarterTests.test_duplicate_job) ... ok
+test_invalid_machine (test_starter.StarterTests.test_invalid_machine) ... ok
+test_merge (test_starter.StarterTests.test_merge) ... ok
+test_full_plan_counts_and_disjoint_ids (test_validation.ValidationTests.test_full_plan_counts_and_disjoint_ids) ... ok
+test_rank_a_complete_and_deterministic (test_validation.ValidationTests.test_rank_a_complete_and_deterministic) ... ok
+test_rank_b_matches_both_screeners (test_validation.ValidationTests.test_rank_b_matches_both_screeners) ... ok
+test_smoke_cannot_freeze (test_validation.ValidationTests.test_smoke_cannot_freeze) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 6.392s
+
+OK
