@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "0ac5c29504441aedfd4fdef949e9259fa52a13ed2842fcbf616ff0eb2dc5e3b4",
+    "history.json": "bef34d8db5bbb6d9cd50b756f0ac997a9244693a2c8f8e8b2835666190cfb164"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M1\", \"J10\": \"M2\"}",
+      "completed_seconds": 2.8840026250109076,
+      "evaluation": 1843,
+      "generation": 24,
+      "makespan": 259.1363503962558,
+      "order": "[\"J07\", \"J09\", \"J06\", \"J08\", \"J02\", \"J04\", \"J05\", \"J03\", \"J01\", \"J10\"]",
+      "tail_weighted_tardiness": 3341.726224802195,
+      "weighted_tardiness": 1998.579862735718
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    720.866468222832,
+    35952.5222204786,
+    54192.140029190305
+  ],
+  "summary": {
+    "best_makespan": 259.1363503962558,
+    "best_tail_weighted_tardiness": 3341.726224802195,
+    "best_weighted_tardiness": 1998.579862735718,
+    "compromise_evaluation": 1843,
+    "compromise_makespan": 259.1363503962558,
+    "compromise_tail_weighted_tardiness": 3341.726224802195,
+    "compromise_weighted_tardiness": 1998.579862735718,
+    "eligible_evaluations": 2000,
+    "eligible_scenario_decodes": 60000,
+    "exact_evaluations": 2000,
+    "hypervolume": 0.8030570295324435,
+    "method": "NSGA-II",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": null,
+    "rf_exploration_mae_tail_weighted_tardiness": null,
+    "rf_exploration_mae_weighted_tardiness": null,
+    "rf_exploration_prediction_count": 0,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": null,
+    "rf_mae_tail_weighted_tardiness": null,
+    "rf_mae_weighted_tardiness": null,
+    "rf_model_fits": 0,
+    "rf_prediction_count": 0,
+    "runtime_seconds": 3.135601749876514,
+    "scenario_decodes": 60000,
+    "stop_reason": "evaluation_budget",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 1
+  },
+  "task": {
+    "instance": "t0p25_b2p5_m3_n10_r1",
+    "method": "NSGA-II",
+    "regime": "equal_evaluations",
+    "seed": 93106
+  }
+}

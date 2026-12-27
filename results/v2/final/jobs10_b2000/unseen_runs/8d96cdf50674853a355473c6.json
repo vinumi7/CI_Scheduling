@@ -1,0 +1,103 @@
+{
+  "plan_hash": "0c773cce9fa4010101465c3d891dd74c655dd03a391ccc743390fbb23c669204",
+  "policies": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M1\", \"J05\": \"M3\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M3\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "evaluation": 688,
+      "makespan": 278.06811701685774,
+      "order": "[\"J02\", \"J07\", \"J05\", \"J06\", \"J10\", \"J09\", \"J04\", \"J01\", \"J03\", \"J08\"]",
+      "search_makespan": 279.1165856074632,
+      "search_tail_weighted_tardiness": 4629.1875743296205,
+      "search_weighted_tardiness": 3542.236667424702,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_30",
+        "stress_high_27",
+        "stress_high_01",
+        "stress_high_11",
+        "stress_high_04",
+        "stress_high_12",
+        "stress_high_13",
+        "stress_high_26"
+      ],
+      "tail_weighted_tardiness": 4711.2374131123925,
+      "weighted_tardiness": 3582.3112708862805
+    },
+    {
+      "assignment": "{\"J01\": \"M3\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M1\", \"J05\": \"M3\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "evaluation": 751,
+      "makespan": 272.9817900541424,
+      "order": "[\"J02\", \"J07\", \"J08\", \"J05\", \"J06\", \"J10\", \"J03\", \"J04\", \"J01\", \"J09\"]",
+      "search_makespan": 275.51889005802434,
+      "search_tail_weighted_tardiness": 4722.980366156038,
+      "search_weighted_tardiness": 3676.1830550497702,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_30",
+        "stress_high_01",
+        "stress_high_27",
+        "stress_high_04",
+        "stress_high_13",
+        "stress_high_11",
+        "stress_high_12",
+        "stress_high_17"
+      ],
+      "tail_weighted_tardiness": 4791.962415280255,
+      "weighted_tardiness": 3685.6484154042228
+    }
+  ],
+  "search_checkpoint_sha256": "3aee5c173271bebb0f5685719b923e06257be0ebd7aaf202750a9e250aa67e82",
+  "summary": {
+    "best_makespan": 272.9817900541424,
+    "best_tail_weighted_tardiness": 4711.2374131123925,
+    "best_weighted_tardiness": 3582.3112708862805,
+    "compromise_evaluation": 751,
+    "compromise_makespan": 272.9817900541424,
+    "compromise_tail_weighted_tardiness": 4791.962415280255,
+    "compromise_weighted_tardiness": 3685.6484154042228,
+    "eligible_evaluations": 825,
+    "eligible_scenario_decodes": 24750,
+    "exact_evaluations": 825,
+    "hypervolume": 0.7290939998299305,
+    "method": "RF Screening",
+    "pareto_policies": 2,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 9.101749403041527,
+    "rf_exploration_mae_tail_weighted_tardiness": 449.9655737454404,
+    "rf_exploration_mae_weighted_tardiness": 405.1921845988496,
+    "rf_exploration_prediction_count": 75,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 9.801979374623643,
+    "rf_mae_tail_weighted_tardiness": 419.37038116717105,
+    "rf_mae_weighted_tardiness": 379.14512036704775,
+    "rf_model_fits": 1,
+    "rf_prediction_count": 375,
+    "runtime_seconds": 4.001520000165328,
+    "scenario_decodes": 24750,
+    "search_best_makespan": 275.51889005802434,
+    "search_best_tail_weighted_tardiness": 4629.1875743296205,
+    "search_best_weighted_tardiness": 3542.236667424702,
+    "search_compromise_makespan": 275.51889005802434,
+    "search_compromise_tail_weighted_tardiness": 4722.980366156038,
+    "search_compromise_weighted_tardiness": 3676.1830550497702,
+    "search_hypervolume": 0.7423144725480274,
+    "search_pareto_policies": 2,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 2,
+    "unseen_evaluation_seconds": 0.008702249964699149,
+    "unseen_policy_evaluations": 2,
+    "unseen_scenario_decodes": 180
+  },
+  "task": {
+    "instance": "t0p25_b2_m3_n10_r3",
+    "method": "RF Screening",
+    "regime": "equal_runtime",
+    "seed": 93101
+  },
+  "unseen_bounds": [
+    769.3070692682203,
+    29681.20397853347,
+    46721.0525625249
+  ]
+}

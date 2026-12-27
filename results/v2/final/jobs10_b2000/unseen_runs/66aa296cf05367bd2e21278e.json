@@ -1,0 +1,103 @@
+{
+  "plan_hash": "0c773cce9fa4010101465c3d891dd74c655dd03a391ccc743390fbb23c669204",
+  "policies": [
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M3\", \"J03\": \"M3\", \"J04\": \"M1\", \"J05\": \"M1\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M3\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "evaluation": 1652,
+      "makespan": 275.9279819199846,
+      "order": "[\"J06\", \"J02\", \"J10\", \"J07\", \"J05\", \"J09\", \"J08\", \"J03\", \"J01\", \"J04\"]",
+      "search_makespan": 275.11664747639617,
+      "search_tail_weighted_tardiness": 4469.701750493098,
+      "search_weighted_tardiness": 3448.324050083548,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_30",
+        "stress_high_01",
+        "stress_high_27",
+        "stress_high_04",
+        "stress_high_12",
+        "stress_high_11",
+        "stress_high_13",
+        "stress_high_25"
+      ],
+      "tail_weighted_tardiness": 4580.4851543444065,
+      "weighted_tardiness": 3489.8835512394767
+    },
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M3\", \"J03\": \"M3\", \"J04\": \"M1\", \"J05\": \"M3\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "evaluation": 1804,
+      "makespan": 272.94669725078484,
+      "order": "[\"J06\", \"J02\", \"J10\", \"J07\", \"J05\", \"J09\", \"J08\", \"J03\", \"J01\", \"J04\"]",
+      "search_makespan": 271.584044352892,
+      "search_tail_weighted_tardiness": 4486.047541216822,
+      "search_weighted_tardiness": 3421.0394016210416,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_30",
+        "stress_high_27",
+        "stress_high_11",
+        "stress_high_01",
+        "stress_high_04",
+        "stress_high_12",
+        "stress_high_13",
+        "stress_high_17"
+      ],
+      "tail_weighted_tardiness": 4570.18056960492,
+      "weighted_tardiness": 3457.5512855476945
+    }
+  ],
+  "search_checkpoint_sha256": "d6e3b15ab905ce32de97c62a4e0e3d6bf86a76ff727abc31fa8884d6ff8efd35",
+  "summary": {
+    "best_makespan": 272.94669725078484,
+    "best_tail_weighted_tardiness": 4570.18056960492,
+    "best_weighted_tardiness": 3457.5512855476945,
+    "compromise_evaluation": 1804,
+    "compromise_makespan": 272.94669725078484,
+    "compromise_tail_weighted_tardiness": 4570.18056960492,
+    "compromise_weighted_tardiness": 3457.5512855476945,
+    "eligible_evaluations": 2000,
+    "eligible_scenario_decodes": 60000,
+    "exact_evaluations": 2000,
+    "hypervolume": 0.7345152688161003,
+    "method": "RF Screening",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 8.266438358736801,
+    "rf_exploration_mae_tail_weighted_tardiness": 365.57989961563203,
+    "rf_exploration_mae_weighted_tardiness": 354.44912179559253,
+    "rf_exploration_prediction_count": 310,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 5.517920403791625,
+    "rf_mae_tail_weighted_tardiness": 238.68025861179328,
+    "rf_mae_weighted_tardiness": 239.65829716461212,
+    "rf_model_fits": 5,
+    "rf_prediction_count": 1550,
+    "runtime_seconds": 31.48269608290866,
+    "scenario_decodes": 60000,
+    "search_best_makespan": 271.584044352892,
+    "search_best_tail_weighted_tardiness": 4469.701750493098,
+    "search_best_weighted_tardiness": 3421.0394016210416,
+    "search_compromise_makespan": 271.584044352892,
+    "search_compromise_tail_weighted_tardiness": 4486.047541216822,
+    "search_compromise_weighted_tardiness": 3421.0394016210416,
+    "search_hypervolume": 0.7527422209478417,
+    "search_pareto_policies": 2,
+    "stop_reason": "evaluation_budget",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 1,
+    "unseen_evaluation_seconds": 0.009161500027403235,
+    "unseen_policy_evaluations": 2,
+    "unseen_scenario_decodes": 180
+  },
+  "task": {
+    "instance": "t0p25_b2_m3_n10_r3",
+    "method": "RF Screening",
+    "regime": "equal_evaluations",
+    "seed": 93108
+  },
+  "unseen_bounds": [
+    769.3070692682203,
+    29681.20397853347,
+    46721.0525625249
+  ]
+}

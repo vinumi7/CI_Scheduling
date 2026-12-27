@@ -1,0 +1,103 @@
+{
+  "plan_hash": "0c773cce9fa4010101465c3d891dd74c655dd03a391ccc743390fbb23c669204",
+  "policies": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M3\", \"J03\": \"M1\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M3\", \"J07\": \"M1\", \"J08\": \"M2\", \"J09\": \"M2\", \"J10\": \"M1\"}",
+      "evaluation": 704,
+      "makespan": 263.71369821181014,
+      "order": "[\"J01\", \"J04\", \"J06\", \"J07\", \"J10\", \"J09\", \"J05\", \"J03\", \"J08\", \"J02\"]",
+      "search_makespan": 261.7015045972713,
+      "search_tail_weighted_tardiness": 3236.717271398899,
+      "search_weighted_tardiness": 2279.369131175107,
+      "tail_scenarios": [
+        "stress_high_08",
+        "stress_high_26",
+        "stress_high_24",
+        "stress_high_09",
+        "stress_high_15",
+        "stress_moderate_20",
+        "stress_moderate_09",
+        "stress_moderate_21",
+        "stress_moderate_19"
+      ],
+      "tail_weighted_tardiness": 3175.042424425714,
+      "weighted_tardiness": 2251.742289156186
+    },
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M3\", \"J07\": \"M3\", \"J08\": \"M2\", \"J09\": \"M2\", \"J10\": \"M3\"}",
+      "evaluation": 706,
+      "makespan": 281.2027244740568,
+      "order": "[\"J07\", \"J04\", \"J06\", \"J05\", \"J01\", \"J09\", \"J10\", \"J08\", \"J03\", \"J02\"]",
+      "search_makespan": 281.0433835008177,
+      "search_tail_weighted_tardiness": 3112.4044500855475,
+      "search_weighted_tardiness": 2112.6618043345,
+      "tail_scenarios": [
+        "stress_high_26",
+        "stress_high_15",
+        "stress_moderate_09",
+        "stress_moderate_19",
+        "stress_high_27",
+        "stress_high_29",
+        "stress_moderate_03",
+        "stress_high_21",
+        "stress_high_24"
+      ],
+      "tail_weighted_tardiness": 3184.6184936494215,
+      "weighted_tardiness": 2079.4009971206347
+    }
+  ],
+  "search_checkpoint_sha256": "0ba7c1688814e15256a603d45bb03e56b4402090847324cf33f5ef42c7261972",
+  "summary": {
+    "best_makespan": 263.71369821181014,
+    "best_tail_weighted_tardiness": 3175.042424425714,
+    "best_weighted_tardiness": 2079.4009971206347,
+    "compromise_evaluation": 704,
+    "compromise_makespan": 263.71369821181014,
+    "compromise_tail_weighted_tardiness": 3175.042424425714,
+    "compromise_weighted_tardiness": 2251.742289156186,
+    "eligible_evaluations": 770,
+    "eligible_scenario_decodes": 23100,
+    "exact_evaluations": 771,
+    "hypervolume": 0.7248976303035664,
+    "method": "RF Screening",
+    "pareto_policies": 2,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 11.89156657438785,
+    "rf_exploration_mae_tail_weighted_tardiness": 697.7822445590225,
+    "rf_exploration_mae_weighted_tardiness": 622.734850040382,
+    "rf_exploration_prediction_count": 60,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 10.68515697517545,
+    "rf_mae_tail_weighted_tardiness": 561.3559220093753,
+    "rf_mae_weighted_tardiness": 531.9707310495,
+    "rf_model_fits": 1,
+    "rf_prediction_count": 320,
+    "runtime_seconds": 4.007104041986167,
+    "scenario_decodes": 23130,
+    "search_best_makespan": 261.7015045972713,
+    "search_best_tail_weighted_tardiness": 3112.4044500855475,
+    "search_best_weighted_tardiness": 2112.6618043345,
+    "search_compromise_makespan": 261.7015045972713,
+    "search_compromise_tail_weighted_tardiness": 3236.717271398899,
+    "search_compromise_weighted_tardiness": 2279.369131175107,
+    "search_hypervolume": 0.7406417882808581,
+    "search_pareto_policies": 2,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 2,
+    "unseen_evaluation_seconds": 0.008959166007116437,
+    "unseen_policy_evaluations": 2,
+    "unseen_scenario_decodes": 180
+  },
+  "task": {
+    "instance": "t0p75_b2_m3_n10_r1",
+    "method": "RF Screening",
+    "regime": "equal_runtime",
+    "seed": 93110
+  },
+  "unseen_bounds": [
+    646.9961949222893,
+    27576.809746114464,
+    40728.009682722186
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "9683ff116eb12fae2812c7ae6a67a5fc23183eb6b89bf0659255aa3ad143a0d2",
+    "history.json": "020c342be644e28ef9f9467412928529779e85711013d477bca91303854067d2",
+    "model_updates.json": "a24215f8b96633202e866c5073fadce948d86c80c6b772a98a15beb692fefee0",
+    "screening_log.csv.gz": "a3fb8bb490658d1d39204a5d40c72622fc2e44a4ec76cdb8950dbb5f677f5f00"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M2\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M2\", \"J09\": \"M1\", \"J10\": \"M3\"}",
+      "completed_seconds": 3.815022374968976,
+      "evaluation": 733,
+      "generation": 9,
+      "makespan": 257.7726270738565,
+      "order": "[\"J07\", \"J08\", \"J05\", \"J06\", \"J09\", \"J02\", \"J03\", \"J10\", \"J04\", \"J01\"]",
+      "tail_weighted_tardiness": 3697.818003505836,
+      "weighted_tardiness": 2237.2426177669213
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    720.866468222832,
+    35952.5222204786,
+    54192.140029190305
+  ],
+  "summary": {
+    "best_makespan": 257.7726270738565,
+    "best_tail_weighted_tardiness": 3697.818003505836,
+    "best_weighted_tardiness": 2237.2426177669213,
+    "compromise_evaluation": 733,
+    "compromise_makespan": 257.7726270738565,
+    "compromise_tail_weighted_tardiness": 3697.818003505836,
+    "compromise_weighted_tardiness": 2237.2426177669213,
+    "eligible_evaluations": 781,
+    "eligible_scenario_decodes": 23430,
+    "exact_evaluations": 782,
+    "hypervolume": 0.7949287052246689,
+    "method": "RF Screening",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 8.725743150977662,
+    "rf_exploration_mae_tail_weighted_tardiness": 1252.103475477,
+    "rf_exploration_mae_weighted_tardiness": 1040.8549701559862,
+    "rf_exploration_prediction_count": 60,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 7.910215870587094,
+    "rf_mae_tail_weighted_tardiness": 1133.4784802192728,
+    "rf_mae_weighted_tardiness": 1008.0114221258764,
+    "rf_model_fits": 1,
+    "rf_prediction_count": 331,
+    "runtime_seconds": 4.008551209000871,
+    "scenario_decodes": 23460,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 1
+  },
+  "task": {
+    "instance": "t0p25_b2p5_m3_n10_r1",
+    "method": "RF Screening",
+    "regime": "equal_runtime",
+    "seed": 93108
+  }
+}

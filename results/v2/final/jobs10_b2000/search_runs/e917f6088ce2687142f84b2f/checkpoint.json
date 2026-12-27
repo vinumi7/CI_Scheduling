@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "43b33612251292c22a91dfdcda821085612b99bdd4c883ea86214eae750198e7",
+    "history.json": "fdd523140599bd221b04f5e90925690041f952d9c6a172f487474df7dc1a7ad5"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M2\", \"J04\": \"M3\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M2\", \"J08\": \"M2\", \"J09\": \"M1\", \"J10\": \"M2\"}",
+      "completed_seconds": 0.0,
+      "evaluation": 1,
+      "generation": 0,
+      "makespan": 248.67456603357923,
+      "order": "[\"J10\", \"J06\", \"J08\", \"J09\", \"J05\", \"J07\", \"J01\", \"J04\", \"J03\", \"J02\"]",
+      "tail_weighted_tardiness": 2893.7870149666796,
+      "weighted_tardiness": 1834.2046955526253
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    923.0903705265665,
+    35813.795562115796,
+    44759.45710971541
+  ],
+  "summary": {
+    "best_makespan": 248.67456603357923,
+    "best_tail_weighted_tardiness": 2893.7870149666796,
+    "best_weighted_tardiness": 1834.2046955526253,
+    "compromise_evaluation": 1,
+    "compromise_makespan": 248.67456603357923,
+    "compromise_tail_weighted_tardiness": 2893.7870149666796,
+    "compromise_weighted_tardiness": 1834.2046955526253,
+    "eligible_evaluations": 1,
+    "eligible_scenario_decodes": 30,
+    "exact_evaluations": 1,
+    "hypervolume": 0.9019202335850912,
+    "method": "EDD",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": null,
+    "rf_exploration_mae_tail_weighted_tardiness": null,
+    "rf_exploration_mae_weighted_tardiness": null,
+    "rf_exploration_prediction_count": 0,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": null,
+    "rf_mae_tail_weighted_tardiness": null,
+    "rf_mae_weighted_tardiness": null,
+    "rf_model_fits": 0,
+    "rf_prediction_count": 0,
+    "runtime_seconds": 0.001301957992836833,
+    "scenario_decodes": 30,
+    "stop_reason": "deterministic_reference",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 1
+  },
+  "task": {
+    "instance": "t0p25_b1p5_m3_n10_r2",
+    "method": "EDD",
+    "regime": "reference",
+    "seed": null
+  }
+}

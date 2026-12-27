@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "cc53cce2c68604279288fdd8e27abf31aa9467f160d0ca1468aa03de80bf6969",
+    "history.json": "9f1e6db2c0358cb208fdb23cc8b54dc89b79c57af12fefc85d9c9f8a880cd84e"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M3\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M1\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M3\", \"J09\": \"M1\", \"J10\": \"M2\"}",
+      "completed_seconds": 0.5861447500064969,
+      "evaluation": 454,
+      "generation": 6,
+      "makespan": 281.7200228395942,
+      "order": "[\"J08\", \"J06\", \"J10\", \"J04\", \"J03\", \"J02\", \"J07\", \"J09\", \"J01\", \"J05\"]",
+      "tail_weighted_tardiness": 4811.879019117032,
+      "weighted_tardiness": 3848.1961121312816
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    789.9456266239159,
+    30568.661944828385,
+    48286.00547694326
+  ],
+  "summary": {
+    "best_makespan": 281.7200228395942,
+    "best_tail_weighted_tardiness": 4811.879019117032,
+    "best_weighted_tardiness": 3848.1961121312816,
+    "compromise_evaluation": 454,
+    "compromise_makespan": 281.7200228395942,
+    "compromise_tail_weighted_tardiness": 4811.879019117032,
+    "compromise_weighted_tardiness": 3848.1961121312816,
+    "eligible_evaluations": 3059,
+    "eligible_scenario_decodes": 91770,
+    "exact_evaluations": 3060,
+    "hypervolume": 0.7243750578516206,
+    "method": "Random Search",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": null,
+    "rf_exploration_mae_tail_weighted_tardiness": null,
+    "rf_exploration_mae_weighted_tardiness": null,
+    "rf_exploration_prediction_count": 0,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": null,
+    "rf_mae_tail_weighted_tardiness": null,
+    "rf_mae_weighted_tardiness": null,
+    "rf_model_fits": 0,
+    "rf_prediction_count": 0,
+    "runtime_seconds": 4.000581125030294,
+    "scenario_decodes": 91800,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 1
+  },
+  "task": {
+    "instance": "t0p25_b2_m3_n10_r3",
+    "method": "Random Search",
+    "regime": "equal_runtime",
+    "seed": 93107
+  }
+}

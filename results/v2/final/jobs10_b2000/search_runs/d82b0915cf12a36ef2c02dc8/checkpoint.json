@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "35b7651a103b320f0aa6770ce97f5ebfff6303986dcc5ae930af57baca0e1334",
+    "history.json": "bbf4b1b53dbf44468ce5d33ca7c7eaabbbd21b86ef175563787ef3fc858995b7"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M2\", \"J03\": \"M1\", \"J04\": \"M3\", \"J05\": \"M1\", \"J06\": \"M2\", \"J07\": \"M3\", \"J08\": \"M2\", \"J09\": \"M1\", \"J10\": \"M2\"}",
+      "completed_seconds": 0.0,
+      "evaluation": 1,
+      "generation": 0,
+      "makespan": 405.23015531809375,
+      "order": "[\"J01\", \"J10\", \"J08\", \"J07\", \"J09\", \"J06\", \"J03\", \"J04\", \"J02\", \"J05\"]",
+      "tail_weighted_tardiness": 7602.9269398406195,
+      "weighted_tardiness": 5680.5690525582395
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    1153.2623760302272,
+    42541.019793269545,
+    56819.3736981928
+  ],
+  "summary": {
+    "best_makespan": 405.23015531809375,
+    "best_tail_weighted_tardiness": 7602.9269398406195,
+    "best_weighted_tardiness": 5680.5690525582395,
+    "compromise_evaluation": 1,
+    "compromise_makespan": 405.23015531809375,
+    "compromise_tail_weighted_tardiness": 7602.9269398406195,
+    "compromise_weighted_tardiness": 5680.5690525582395,
+    "eligible_evaluations": 1,
+    "eligible_scenario_decodes": 30,
+    "exact_evaluations": 1,
+    "hypervolume": 0.6990589768758239,
+    "method": "FIFO",
+    "pareto_policies": 1,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": null,
+    "rf_exploration_mae_tail_weighted_tardiness": null,
+    "rf_exploration_mae_weighted_tardiness": null,
+    "rf_exploration_prediction_count": 0,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": null,
+    "rf_mae_tail_weighted_tardiness": null,
+    "rf_mae_weighted_tardiness": null,
+    "rf_model_fits": 0,
+    "rf_prediction_count": 0,
+    "runtime_seconds": 0.0013278340920805931,
+    "scenario_decodes": 30,
+    "stop_reason": "deterministic_reference",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 1
+  },
+  "task": {
+    "instance": "t0p75_b1p5_m3_n10_r1",
+    "method": "FIFO",
+    "regime": "reference",
+    "seed": null
+  }
+}

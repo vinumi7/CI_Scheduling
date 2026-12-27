@@ -1,0 +1,93 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "b05a73e323b08977603fa58381d27777e0eae47674ae26cfce71884aa93c9894",
+    "history.json": "8ef6d47fdc6d4eb0eebf6a3f097df1106fbb0a3e1b079fde33c441e1d009388d",
+    "model_updates.json": "40f34fb14e5d41120034473e4a922d3c5f2c660ca61fd8bed408f5cd14b60e52",
+    "screening_log.csv.gz": "dc0e049352dc870403c3703e4d12bcd00a52874f7d0b14d797e021b951e0fd19"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M3\", \"J05\": \"M2\", \"J06\": \"M3\", \"J07\": \"M1\", \"J08\": \"M2\", \"J09\": \"M3\", \"J10\": \"M1\"}",
+      "completed_seconds": 0.7698467499576509,
+      "evaluation": 394,
+      "generation": 5,
+      "makespan": 249.68833411894886,
+      "order": "[\"J05\", \"J01\", \"J06\", \"J07\", \"J09\", \"J02\", \"J04\", \"J10\", \"J03\", \"J08\"]",
+      "tail_weighted_tardiness": 4895.211553906001,
+      "weighted_tardiness": 3610.420745469798
+    },
+    {
+      "assignment": "{\"J01\": \"M3\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M3\", \"J05\": \"M2\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M2\", \"J09\": \"M3\", \"J10\": \"M1\"}",
+      "completed_seconds": 3.2972049589734524,
+      "evaluation": 455,
+      "generation": 6,
+      "makespan": 250.35943880433982,
+      "order": "[\"J05\", \"J01\", \"J06\", \"J07\", \"J09\", \"J04\", \"J03\", \"J08\", \"J10\", \"J02\"]",
+      "tail_weighted_tardiness": 4766.939998438703,
+      "weighted_tardiness": 3519.623296573562
+    },
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M2\", \"J03\": \"M3\", \"J04\": \"M3\", \"J05\": \"M2\", \"J06\": \"M3\", \"J07\": \"M2\", \"J08\": \"M2\", \"J09\": \"M3\", \"J10\": \"M1\"}",
+      "completed_seconds": 3.577592208981514,
+      "evaluation": 527,
+      "generation": 7,
+      "makespan": 253.02541780179794,
+      "order": "[\"J03\", \"J05\", \"J02\", \"J01\", \"J08\", \"J09\", \"J07\", \"J10\", \"J04\", \"J06\"]",
+      "tail_weighted_tardiness": 4345.57743812435,
+      "weighted_tardiness": 3387.5486903756714
+    },
+    {
+      "assignment": "{\"J01\": \"M3\", \"J02\": \"M2\", \"J03\": \"M2\", \"J04\": \"M3\", \"J05\": \"M2\", \"J06\": \"M3\", \"J07\": \"M3\", \"J08\": \"M2\", \"J09\": \"M1\", \"J10\": \"M1\"}",
+      "completed_seconds": 3.883585291914642,
+      "evaluation": 601,
+      "generation": 8,
+      "makespan": 261.5685167128355,
+      "order": "[\"J05\", \"J01\", \"J06\", \"J07\", \"J02\", \"J04\", \"J03\", \"J08\", \"J09\", \"J10\"]",
+      "tail_weighted_tardiness": 4350.56878328826,
+      "weighted_tardiness": 3292.720924385301
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    703.8223827294499,
+    32190.763901931397,
+    47046.01131612652
+  ],
+  "summary": {
+    "best_makespan": 249.68833411894886,
+    "best_tail_weighted_tardiness": 4345.57743812435,
+    "best_weighted_tardiness": 3292.720924385301,
+    "compromise_evaluation": 455,
+    "compromise_makespan": 250.35943880433982,
+    "compromise_tail_weighted_tardiness": 4766.939998438703,
+    "compromise_weighted_tardiness": 3519.623296573562,
+    "eligible_evaluations": 671,
+    "eligible_scenario_decodes": 20130,
+    "exact_evaluations": 672,
+    "hypervolume": 0.7490915446168604,
+    "method": "RF Screening",
+    "pareto_policies": 4,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 7.055424748317727,
+    "rf_exploration_mae_tail_weighted_tardiness": 566.9695827004326,
+    "rf_exploration_mae_weighted_tardiness": 494.4902148889753,
+    "rf_exploration_prediction_count": 41,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 7.627840052873678,
+    "rf_mae_tail_weighted_tardiness": 445.95687411371205,
+    "rf_mae_weighted_tardiness": 436.09874990135745,
+    "rf_model_fits": 1,
+    "rf_prediction_count": 221,
+    "runtime_seconds": 4.022243625018746,
+    "scenario_decodes": 20160,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 4
+  },
+  "task": {
+    "instance": "t0p5_b1p5_m3_n10_r1",
+    "method": "RF Screening",
+    "regime": "equal_runtime",
+    "seed": 93109
+  }
+}

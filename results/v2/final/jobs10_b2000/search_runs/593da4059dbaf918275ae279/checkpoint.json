@@ -1,0 +1,103 @@
+{
+  "artifact_sha256": {
+    "evaluated_archive.csv.gz": "d8679edcb9cf02bb90904e35fa73b03238b5e53c0b37e9619da24ff54b51e3f1",
+    "history.json": "45298b02d9e57b103a830eb6496562559bcd04af2a41b6bf60b91ba669551158",
+    "model_updates.json": "e82afaca0d0261373cec0789767dc9abf2a8ad760a8279e06ce55d04f0dd59b1",
+    "screening_log.csv.gz": "29640455a0f61706ac9b4186671747e4261007be5d406f009b2866ce2a8ef8d7"
+  },
+  "pareto": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "completed_seconds": 4.14734841696918,
+      "evaluation": 759,
+      "generation": 10,
+      "makespan": 259.1363503962558,
+      "order": "[\"J06\", \"J08\", \"J07\", \"J09\", \"J05\", \"J04\", \"J10\", \"J02\", \"J03\", \"J01\"]",
+      "tail_weighted_tardiness": 3280.45401278535,
+      "weighted_tardiness": 1788.4694875327218
+    },
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M2\", \"J03\": \"M3\", \"J04\": \"M1\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "completed_seconds": 15.75432191696018,
+      "evaluation": 1201,
+      "generation": 16,
+      "makespan": 261.1563107435062,
+      "order": "[\"J09\", \"J06\", \"J08\", \"J07\", \"J05\", \"J02\", \"J10\", \"J04\", \"J03\", \"J01\"]",
+      "tail_weighted_tardiness": 3243.3147287732213,
+      "weighted_tardiness": 1804.7466000760203
+    },
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M1\", \"J10\": \"M2\"}",
+      "completed_seconds": 24.586008083075285,
+      "evaluation": 1730,
+      "generation": 23,
+      "makespan": 259.5940993493178,
+      "order": "[\"J06\", \"J08\", \"J07\", \"J09\", \"J02\", \"J04\", \"J05\", \"J10\", \"J03\", \"J01\"]",
+      "tail_weighted_tardiness": 3254.811304274781,
+      "weighted_tardiness": 2040.5753941214048
+    },
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M1\", \"J05\": \"M2\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M3\"}",
+      "completed_seconds": 24.614329542033374,
+      "evaluation": 1752,
+      "generation": 23,
+      "makespan": 258.9435339143736,
+      "order": "[\"J06\", \"J08\", \"J07\", \"J02\", \"J09\", \"J05\", \"J10\", \"J04\", \"J03\", \"J01\"]",
+      "tail_weighted_tardiness": 3811.5199618744455,
+      "weighted_tardiness": 2362.5500134886493
+    },
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M2\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M3\"}",
+      "completed_seconds": 33.97637445805594,
+      "evaluation": 1954,
+      "generation": 26,
+      "makespan": 257.7726270738565,
+      "order": "[\"J07\", \"J06\", \"J08\", \"J09\", \"J02\", \"J05\", \"J01\", \"J03\", \"J10\", \"J04\"]",
+      "tail_weighted_tardiness": 3832.5045929611774,
+      "weighted_tardiness": 2241.2570045130487
+    }
+  ],
+  "plan_hash": "195e5e7daa35d11d75474e84c02a96316c881beba75fc93fe77493602eb9fce9",
+  "search_bounds": [
+    720.866468222832,
+    35952.5222204786,
+    54192.140029190305
+  ],
+  "summary": {
+    "best_makespan": 257.7726270738565,
+    "best_tail_weighted_tardiness": 3243.3147287732213,
+    "best_weighted_tardiness": 1788.4694875327218,
+    "compromise_evaluation": 759,
+    "compromise_makespan": 259.1363503962558,
+    "compromise_tail_weighted_tardiness": 3280.45401278535,
+    "compromise_weighted_tardiness": 1788.4694875327218,
+    "eligible_evaluations": 2000,
+    "eligible_scenario_decodes": 60000,
+    "exact_evaluations": 2000,
+    "hypervolume": 0.8109824017159708,
+    "method": "RF Screening",
+    "pareto_policies": 5,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 8.498986014048219,
+    "rf_exploration_mae_tail_weighted_tardiness": 1115.142515004809,
+    "rf_exploration_mae_weighted_tardiness": 977.8213064976829,
+    "rf_exploration_prediction_count": 310,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 5.069163372658,
+    "rf_mae_tail_weighted_tardiness": 701.9753639420486,
+    "rf_mae_weighted_tardiness": 622.804712654101,
+    "rf_model_fits": 5,
+    "rf_prediction_count": 1550,
+    "runtime_seconds": 34.04556200001389,
+    "scenario_decodes": 60000,
+    "stop_reason": "evaluation_budget",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 5
+  },
+  "task": {
+    "instance": "t0p25_b2p5_m3_n10_r1",
+    "method": "RF Screening",
+    "regime": "equal_evaluations",
+    "seed": 93103
+  }
+}

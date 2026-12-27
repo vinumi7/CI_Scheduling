@@ -1,0 +1,103 @@
+{
+  "plan_hash": "0c773cce9fa4010101465c3d891dd74c655dd03a391ccc743390fbb23c669204",
+  "policies": [
+    {
+      "assignment": "{\"J01\": \"M3\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M3\", \"J05\": \"M1\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M3\", \"J09\": \"M2\", \"J10\": \"M1\"}",
+      "evaluation": 479,
+      "makespan": 335.46110139627774,
+      "order": "[\"J02\", \"J06\", \"J09\", \"J07\", \"J04\", \"J03\", \"J10\", \"J08\", \"J05\", \"J01\"]",
+      "search_makespan": 329.12367861412343,
+      "search_tail_weighted_tardiness": 4874.259445004858,
+      "search_weighted_tardiness": 3838.7818257384483,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_27",
+        "stress_high_25",
+        "stress_high_30",
+        "stress_high_15",
+        "stress_high_03",
+        "stress_high_11",
+        "stress_high_01",
+        "stress_high_13"
+      ],
+      "tail_weighted_tardiness": 5012.002617840297,
+      "weighted_tardiness": 3885.202549483861
+    },
+    {
+      "assignment": "{\"J01\": \"M2\", \"J02\": \"M3\", \"J03\": \"M2\", \"J04\": \"M1\", \"J05\": \"M1\", \"J06\": \"M2\", \"J07\": \"M1\", \"J08\": \"M3\", \"J09\": \"M2\", \"J10\": \"M3\"}",
+      "evaluation": 640,
+      "makespan": 285.8351278210293,
+      "order": "[\"J07\", \"J06\", \"J05\", \"J09\", \"J04\", \"J03\", \"J08\", \"J10\", \"J01\", \"J02\"]",
+      "search_makespan": 285.9104666051301,
+      "search_tail_weighted_tardiness": 4909.445808017873,
+      "search_weighted_tardiness": 3960.1759534658963,
+      "tail_scenarios": [
+        "stress_high_07",
+        "stress_high_27",
+        "stress_high_18",
+        "stress_high_25",
+        "stress_high_12",
+        "stress_high_11",
+        "stress_high_01",
+        "stress_high_30",
+        "stress_high_17"
+      ],
+      "tail_weighted_tardiness": 5063.782646157092,
+      "weighted_tardiness": 3941.6839750628137
+    }
+  ],
+  "search_checkpoint_sha256": "038ad4a70d36985bf82b10a9484e89dad5e3df72caf847e7e0dae5d1fc2081e2",
+  "summary": {
+    "best_makespan": 285.8351278210293,
+    "best_tail_weighted_tardiness": 5012.002617840297,
+    "best_weighted_tardiness": 3885.202549483861,
+    "compromise_evaluation": 640,
+    "compromise_makespan": 285.8351278210293,
+    "compromise_tail_weighted_tardiness": 5063.782646157092,
+    "compromise_weighted_tardiness": 3941.6839750628137,
+    "eligible_evaluations": 675,
+    "eligible_scenario_decodes": 20250,
+    "exact_evaluations": 675,
+    "hypervolume": 0.7006169179740017,
+    "method": "RF Screening",
+    "pareto_policies": 2,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 8.654136610042674,
+    "rf_exploration_mae_tail_weighted_tardiness": 391.7762302279108,
+    "rf_exploration_mae_weighted_tardiness": 388.01164058097606,
+    "rf_exploration_prediction_count": 45,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 8.6034985183086,
+    "rf_mae_tail_weighted_tardiness": 380.5619417424409,
+    "rf_mae_weighted_tardiness": 378.3289339284546,
+    "rf_model_fits": 1,
+    "rf_prediction_count": 225,
+    "runtime_seconds": 4.0085587908979505,
+    "scenario_decodes": 20250,
+    "search_best_makespan": 285.9104666051301,
+    "search_best_tail_weighted_tardiness": 4874.259445004858,
+    "search_best_weighted_tardiness": 3838.7818257384483,
+    "search_compromise_makespan": 285.9104666051301,
+    "search_compromise_tail_weighted_tardiness": 4909.445808017873,
+    "search_compromise_weighted_tardiness": 3960.1759534658963,
+    "search_hypervolume": 0.7182484182749194,
+    "search_pareto_policies": 2,
+    "stop_reason": "time_limit",
+    "time_limit_seconds": 4,
+    "unique_pareto_objectives": 2,
+    "unseen_evaluation_seconds": 0.00861462508328259,
+    "unseen_policy_evaluations": 2,
+    "unseen_scenario_decodes": 180
+  },
+  "task": {
+    "instance": "t0p25_b2_m3_n10_r3",
+    "method": "RF Screening",
+    "regime": "equal_runtime",
+    "seed": 93108
+  },
+  "unseen_bounds": [
+    769.3070692682203,
+    29681.20397853347,
+    46721.0525625249
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "plan_hash": "0c773cce9fa4010101465c3d891dd74c655dd03a391ccc743390fbb23c669204",
+  "policies": [
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M3\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M2\"}",
+      "evaluation": 1351,
+      "makespan": 261.99812899330277,
+      "order": "[\"J06\", \"J08\", \"J09\", \"J05\", \"J04\", \"J07\", \"J10\", \"J03\", \"J02\", \"J01\"]",
+      "search_makespan": 259.1363503962558,
+      "search_tail_weighted_tardiness": 3280.45401278535,
+      "search_weighted_tardiness": 1788.4694875327218,
+      "tail_scenarios": [
+        "stress_high_27",
+        "stress_high_04",
+        "stress_high_12",
+        "stress_high_29",
+        "stress_high_15",
+        "stress_high_13",
+        "stress_high_11",
+        "stress_high_10",
+        "stress_high_05"
+      ],
+      "tail_weighted_tardiness": 3010.0936813409153,
+      "weighted_tardiness": 1866.2024839160424
+    },
+    {
+      "assignment": "{\"J01\": \"M1\", \"J02\": \"M1\", \"J03\": \"M3\", \"J04\": \"M2\", \"J05\": \"M2\", \"J06\": \"M1\", \"J07\": \"M1\", \"J08\": \"M1\", \"J09\": \"M2\", \"J10\": \"M3\"}",
+      "evaluation": 1503,
+      "makespan": 260.89398139740945,
+      "order": "[\"J06\", \"J08\", \"J07\", \"J09\", \"J02\", \"J03\", \"J10\", \"J01\", \"J05\", \"J04\"]",
+      "search_makespan": 257.7726270738565,
+      "search_tail_weighted_tardiness": 3587.530057727806,
+      "search_weighted_tardiness": 2106.9727912145763,
+      "tail_scenarios": [
+        "stress_high_27",
+        "stress_high_04",
+        "stress_high_12",
+        "stress_high_15",
+        "stress_high_13",
+        "stress_high_23",
+        "stress_high_08",
+        "stress_high_02",
+        "stress_high_17"
+      ],
+      "tail_weighted_tardiness": 3218.5228926472814,
+      "weighted_tardiness": 2159.9078210038806
+    }
+  ],
+  "search_checkpoint_sha256": "163c89edd0796a4eb89d801078283b09977c9cc28e1032bb4c3a366e12de05c3",
+  "summary": {
+    "best_makespan": 260.89398139740945,
+    "best_tail_weighted_tardiness": 3010.0936813409153,
+    "best_weighted_tardiness": 1866.2024839160424,
+    "compromise_evaluation": 1351,
+    "compromise_makespan": 261.99812899330277,
+    "compromise_tail_weighted_tardiness": 3010.0936813409153,
+    "compromise_weighted_tardiness": 1866.2024839160424,
+    "eligible_evaluations": 2000,
+    "eligible_scenario_decodes": 60000,
+    "exact_evaluations": 2000,
+    "hypervolume": 0.8136137133328989,
+    "method": "RF Screening",
+    "pareto_policies": 2,
+    "random_screened_evaluations": 0,
+    "rf_exploration_mae_makespan": 7.763684600906524,
+    "rf_exploration_mae_tail_weighted_tardiness": 1193.5659292255457,
+    "rf_exploration_mae_weighted_tardiness": 1027.2647427342656,
+    "rf_exploration_prediction_count": 310,
+    "rf_fallback_generations": 0,
+    "rf_mae_makespan": 5.373952512156816,
+    "rf_mae_tail_weighted_tardiness": 778.074129202017,
+    "rf_mae_weighted_tardiness": 701.2217809647461,
+    "rf_model_fits": 5,
+    "rf_prediction_count": 1550,
+    "runtime_seconds": 35.64216445805505,
+    "scenario_decodes": 60000,
+    "search_best_makespan": 257.7726270738565,
+    "search_best_tail_weighted_tardiness": 3280.45401278535,
+    "search_best_weighted_tardiness": 1788.4694875327218,
+    "search_compromise_makespan": 259.1363503962558,
+    "search_compromise_tail_weighted_tardiness": 3280.45401278535,
+    "search_compromise_weighted_tardiness": 1788.4694875327218,
+    "search_hypervolume": 0.8104666466406231,
+    "search_pareto_policies": 2,
+    "stop_reason": "evaluation_budget",
+    "time_limit_seconds": null,
+    "unique_pareto_objectives": 2,
+    "unseen_evaluation_seconds": 0.008739750133827329,
+    "unseen_policy_evaluations": 2,
+    "unseen_scenario_decodes": 180
+  },
+  "task": {
+    "instance": "t0p25_b2p5_m3_n10_r1",
+    "method": "RF Screening",
+    "regime": "equal_evaluations",
+    "seed": 93107
+  },
+  "unseen_bounds": [
+    726.3927903480171,
+    36261.99625948896,
+    57253.06821717048
+  ]
+}
