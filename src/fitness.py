@@ -1,11 +1,10 @@
 """Validate decoded schedules and evaluate one policy across search scenarios."""
 from dataclasses import dataclass
 from math import isclose, isfinite
-from statistics import mean
 
 from src.data import Instance, MACHINES
 from src.scheduler import ScheduledJob, decode
-from src.objectives import evaluate
+from src.objectives import evaluate, aggregate_objectives
 from src.benchmark import Benchmark
 
 EPS = 1e-8
@@ -15,14 +14,14 @@ EPS = 1e-8
 class ScenarioResult:
     scenario_id: str
     schedule: tuple[ScheduledJob, ...]
-    objectives: tuple[float, float, float]
+    objectives: tuple[float, float]
 
 
 @dataclass(frozen=True)
 class FitnessResult:
-    mean_objectives: tuple[float, float, float]
-    worst_objectives: tuple[float, float, float]
+    objectives: tuple[float, float, float]
     scenarios: tuple[ScenarioResult, ...]
+    tail_scenario_ids: tuple[str, ...]
 
 
 def validate_schedule(instance: Instance, schedule, order, assignment):
@@ -52,9 +51,20 @@ def validate_schedule(instance: Instance, schedule, order, assignment):
 
 
 def evaluate_policy(benchmark: Benchmark, order, assignment) -> FitnessResult:
-    """Exactly one full fitness call: one decode for each of seven calendars."""
-    if len(benchmark.scenarios) != 7:
-        raise ValueError("Search fitness requires exactly seven calendars")
+    """One exact search fitness call = 30 scenario decodes."""
+    if benchmark.partition != "search" or len(benchmark.scenarios) != 30:
+        raise ValueError("Search fitness requires exactly 30 search scenarios")
+    return _evaluate(benchmark, order, assignment)
+
+
+def evaluate_frozen_policy(benchmark: Benchmark, order, assignment) -> FitnessResult:
+    """Evaluate a frozen policy on 90 unseen scenarios; never used in optimisation."""
+    if benchmark.partition != "stress" or benchmark.split != "evaluation" or len(benchmark.scenarios) != 90:
+        raise ValueError("Final fitness requires 90 unseen evaluation scenarios")
+    return _evaluate(benchmark, order, assignment)
+
+
+def _evaluate(benchmark, order, assignment):
     results = []
     for scenario_id, instance in benchmark.scenarios:
         schedule = decode(instance, order, assignment)
@@ -63,8 +73,9 @@ def evaluate_policy(benchmark: Benchmark, order, assignment) -> FitnessResult:
         if any(not isfinite(v) or v < -EPS for v in scores):
             raise ValueError("Invalid objective vector")
         results.append(ScenarioResult(scenario_id, tuple(schedule), scores))
-    columns = list(zip(*(r.objectives for r in results)))
-    return FitnessResult(tuple(mean(c) for c in columns), tuple(max(c) for c in columns), tuple(results))
+    tail = sorted(results, key=lambda r: (-r.objectives[1], r.scenario_id))[:len(results)//10]
+    return FitnessResult(aggregate_objectives(r.objectives for r in results), tuple(results),
+                         tuple(r.scenario_id for r in tail))
 
 
 def demo_policy(instance: Instance):

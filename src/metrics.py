@@ -3,23 +3,29 @@ from math import isfinite
 from src.data import MACHINES
 from src.scheduler import earliest_start
 from src.fitness import evaluate_policy
+from src.objectives import aggregate_objectives
 from src.nsga2 import dominates
 
 REFERENCE = (1.1, 1.1, 1.1)
 
 
 def objective_bounds(benchmark):
-    """Section 7.2: conservative, instance-specific bounds shared by both methods."""
-    instance = benchmark.scenarios[0][1]
-    last_release = max(j.release for j in instance.jobs)
-    last_downtime_end = max((b for _, scenario in benchmark.scenarios
-                             for intervals in scenario.downtime.values()
-                             for _, b in intervals), default=0)
-    completion_bound = max(last_release, last_downtime_end) + sum(
-        max(j.processing.values()) for j in instance.jobs)
-    return (max(1, completion_bound),
-            max(1, sum(j.weight * max(0, completion_bound-j.due) for j in instance.jobs)),
-            max(1, len(instance.jobs)*completion_bound))
+    """Conservative input-only bounds, shared across methods on this scenario set.
+
+    All jobs could run serially after the latest release/calendar end; even
+    that conservative envelope dominates the decoder's completion times.
+    Aggregate the per-scenario bounds using the same definition as fitness.
+    """
+    bounds = []
+    for _, instance in benchmark.scenarios:
+        last_release = max(j.release for j in instance.jobs)
+        last_downtime_end = max((b for intervals in instance.downtime.values()
+                                 for _, b in intervals), default=0)
+        completion = max(last_release, last_downtime_end) + sum(
+            max(j.processing.values()) for j in instance.jobs)
+        tardiness = sum(j.weight * max(0, completion-j.due) for j in instance.jobs)
+        bounds.append((completion, tardiness))
+    return tuple(max(1.0, v) for v in aggregate_objectives(bounds))
 
 
 def normalise(point, bounds):
@@ -70,7 +76,7 @@ def hypervolume(points, reference=REFERENCE):
 
 def dispatch_policy(benchmark, rule):
     """FIFO or EDD, then choose earliest nominal feasible completion per job."""
-    instance=benchmark.scenarios[0][1]
+    instance=benchmark.nominal
     if rule not in ("FIFO","EDD"):
         raise ValueError("Unknown dispatch rule")
     jobs=sorted(instance.jobs,key=lambda j:((j.release if rule=="FIFO" else j.due),j.job_id))
@@ -92,4 +98,4 @@ def dispatch_policy(benchmark, rule):
 
 def dispatch_scores(benchmark,rule):
     order,assignment=dispatch_policy(benchmark,rule)
-    return evaluate_policy(benchmark,order,assignment).mean_objectives
+    return evaluate_policy(benchmark,order,assignment).objectives

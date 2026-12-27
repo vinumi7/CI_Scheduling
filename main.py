@@ -23,8 +23,7 @@ def main():
     print(f"{'Job':<6}{'Machine':<9}{'Start':>8}{'End':>8}")
     for job in schedule:
         print(f"{job.job_id:<6}{job.machine:<9}{job.start:>8.1f}{job.end:>8.1f}")
-    for name, value in zip(("Makespan", "Weighted tardiness",
-                            "Direct downtime-induced waiting"), evaluate(schedule)):
+    for name, value in zip(("Makespan", "Weighted tardiness"), evaluate(schedule)):
         print(f"{name}: {value:.2f}")
 
 

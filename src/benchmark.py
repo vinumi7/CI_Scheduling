@@ -1,4 +1,4 @@
-"""Load the derived benchmark and only the seven search calendars."""
+"""Load Version 2 joint scenarios with explicit nominal and partition separation."""
 from dataclasses import dataclass
 from hashlib import sha256
 from math import isclose
@@ -13,6 +13,8 @@ class Benchmark:
     instance_id: str
     split: str
     scenarios: tuple[tuple[str, Instance], ...]
+    nominal: Instance
+    partition: str = "search"
 
 
 def read_calendar(machines):
@@ -33,17 +35,30 @@ def read_calendar(machines):
 
 
 def load_benchmark(instance_id: str, data_dir: Path = Path("data")) -> Benchmark:
+    """Optimisation loader: reads only the 30 search scenarios."""
+    return _load_partition(instance_id, data_dir, "search")
+
+
+def load_unseen_benchmark(instance_id: str, data_dir: Path = Path("data")) -> Benchmark:
+    """Final evaluation only: call after settings and policies are frozen."""
+    return _load_partition(instance_id, data_dir, "stress")
+
+
+def _load_partition(instance_id: str, data_dir: Path, partition: str) -> Benchmark:
     if not instance_id or Path(instance_id).name != instance_id:
         raise ValueError("Provide a single instance ID, not a path")
     source = (data_dir / "processed" / "instances" / f"{instance_id}.json").read_bytes()
     raw = json.loads(source)
-    # No stress-calendar loading in this module.
-    search = json.loads((data_dir / "scenarios" / "search" / f"{instance_id}.json").read_text())
+    if partition not in ("search", "stress"):
+        raise ValueError("Invalid scenario partition")
+    if partition == "stress" and raw["split"] != "evaluation":
+        raise ValueError("Final unseen evaluation is restricted to evaluation instances")
+    search = json.loads((data_dir / "scenarios" / partition / f"{instance_id}.json").read_text())
     if (raw["instance_id"] != instance_id or search["instance_id"] != instance_id
             or search["source_sha256"] != sha256(source).hexdigest()
             or search["source_split"] != raw["split"]
             or search["num_jobs"] != raw["num_jobs"]
-            or search["partition"] != "search"):
+            or search["partition"] != partition or search.get("schema_version") != 2):
         raise ValueError("Benchmark and search calendar provenance mismatch")
     if raw["num_machines"] != len(MACHINES) or raw["num_jobs"] not in (10, 30, 50):
         raise ValueError("Unexpected instance dimensions")
@@ -68,23 +83,46 @@ def load_benchmark(instance_id: str, data_dir: Path = Path("data")) -> Benchmark
                         processing))
     if len(jobs) != raw["num_jobs"]:
         raise ValueError("Job count mismatch")
-    expected = ["nominal"] + [f"search_{level}_{draw:02d}"
-                              for level in ("low", "moderate", "high") for draw in (1, 2)]
+    draws = 10 if partition == "search" else 30
+    expected = [f"{partition}_{level}_{draw:02d}"
+                for level in ("low", "moderate", "high") for draw in range(1, draws + 1)]
     records = search["scenarios"]
-    if search["scenario_count"] != 7 or [r["scenario_id"] for r in records] != expected:
-        raise ValueError("Expected the seven named search calendars")
-    seeds = [r["seed"] for r in records[1:]]
-    if records[0]["seed"] is not None or None in seeds or len(set(seeds)) != 6:
-        raise ValueError("Invalid scenario draw seeds")
-    nominal = read_calendar(raw["machines"])
+    if (search["scenario_count"] != 3 * draws
+            or search.get("draws_per_severity") != draws
+            or search.get("processing_factor_range") != [0.85, 1.15]
+            or [r["scenario_id"] for r in records] != expected):
+        raise ValueError("Unexpected Version 2 scenario count, names or factor range")
+    seeds = [r[key] for r in records for key in ("seed", "processing_seed")]
+    if any(type(x) is not int or x < 0 for x in seeds) or len(set(seeds)) != 6 * draws:
+        raise ValueError("Invalid or duplicate random stream seeds")
+    nominal = Instance(tuple(jobs), read_calendar(raw["machines"]))
     scenarios = []
     for record in records:
+        level, draw = record["scenario_id"].split("_")[1:]
+        if record["severity"] != level or record["draw"] != int(draw):
+            raise ValueError("Scenario ID and severity/draw metadata mismatch")
         calendar = read_calendar(record["machines"])
-        if record["scenario_id"] == "nominal" and calendar != nominal:
-            raise ValueError("Nominal calendar mismatch")
-        for m, intervals in nominal.items():
+        for m, intervals in nominal.downtime.items():
             for a, b in intervals:
                 if not any(x <= a and y >= b for x, y in calendar[m]):
                     raise ValueError("Scenario removed nominal unavailability")
-        scenarios.append((record["scenario_id"], Instance(tuple(jobs), calendar)))
-    return Benchmark(instance_id, raw["split"], tuple(scenarios))
+        factors = record["processing_time_factors"]
+        if set(factors) != seen:
+            raise ValueError("Scenario factors do not match source job IDs")
+        varied_jobs = []
+        for job in jobs:
+            f = factors[job.job_id]
+            if set(f) != set(job.processing):
+                raise ValueError("Scenario factor eligibility mismatch")
+            varied = {}
+            for m, p in job.processing.items():
+                factor = number(f[m], "scenario processing factor")
+                if not 0.85 <= factor <= 1.15:
+                    raise ValueError("Scenario processing factor outside ±15%")
+                duration = number(p * factor, "scenario processing duration")
+                if duration <= 0:
+                    raise ValueError("Scenario duration must be positive")
+                varied[m] = duration
+            varied_jobs.append(Job(job.job_id, job.release, job.due, job.weight, varied))
+        scenarios.append((record["scenario_id"], Instance(tuple(varied_jobs), calendar)))
+    return Benchmark(instance_id, raw["split"], tuple(scenarios), nominal, partition)
