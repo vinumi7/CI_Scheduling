@@ -1,100 +1,117 @@
-"""Read-only dashboard helpers. No tuning or optimisation of frozen policies."""
-import json
+"""Read-only presentation helpers for version 2 final results."""
+from math import isclose
 from pathlib import Path
-import matplotlib.pyplot as plt
-from matplotlib.patches import Patch
-import pandas as pd
-from src.data import MACHINES
+import json
+
+from src.experiments import METHODS
+from src.final_protocol import REFERENCES, REGIMES, checkpoint_name, task_id
+from src.objectives import OBJECTIVE_NAMES, evaluate
+from src.protocol import read_json, file_hash, object_hash, input_hashes
+from src.benchmark import load_benchmark, load_unseen_benchmark
+from src.fitness import evaluate_policy, evaluate_frozen_policy, validate_schedule
 from src.scheduler import decode
-from src.objectives import evaluate
-from src.fitness import validate_schedule
-from src.metrics import objective_bounds, normalise, hypervolume
 
-OBJECTIVES=("makespan","weighted_tardiness","direct_waiting")
-LABELS=("Makespan","Weighted tardiness","Direct downtime waiting")
-METHODS={"nsga2":"NSGA-II","hybrid":"RF-assisted NSGA-II"}
-COLORS={"nsga2":"#3973AC","hybrid":"#159184"}
+LABELS = ("Mean makespan", "Mean weighted tardiness", "Worst-10% weighted tardiness")
+NAMES = {k: k for k in METHODS} | {"RF Screening": "RF-assisted NSGA-II"}
 
 
-def read_json(path):
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+def load_summary(folder):
+    s = read_json(Path(folder)/"final_summary.json")
+    if s["schema_version"] != 2 or s["settings"]["status"] != "frozen":
+        raise ValueError("Expected a completed version 2 experiment")
+    if s["actual_search_scenario_decodes"] != 30*s["actual_search_evaluations"] or s["unseen_scenario_decodes"] != 90*s["unseen_policy_evaluations"]:
+        raise ValueError("Invalid scenario counts")
+    for partition in ("search", "unseen"):
+        for regime in REGIMES:
+            comparison(s, partition, regime)
+    return s
 
 
-def decode_policy(instance, order, assignment):
-    if isinstance(order,str):
-        order=json.loads(order)
-    if isinstance(assignment,str):
-        assignment=json.loads(assignment)
-    schedule=decode(instance,list(order),dict(assignment))
-    validate_schedule(instance,schedule,list(order),dict(assignment))
-    scores=evaluate(schedule)
-    table=pd.DataFrame([{
-        "Job":j.job_id,"Machine":j.machine,"Ready":j.ready,"Start":j.start,
-        "Completion":j.end,"Duration":j.end-j.start,"Due":j.due,
-        "Weight":j.weight,"Weighted tardiness":j.weight*max(0,j.end-j.due),
-        "Downtime waiting":j.start-j.ready,
-    } for j in schedule]).sort_values(["Machine","Start"])
-    return schedule,scores,table
+def comparison(s, partition, regime):
+    if partition not in ("search", "unseen") or regime not in REGIMES:
+        raise ValueError("Invalid comparison scope")
+    rows = [r for r in s[partition+"_summary"] if r["regime"] == regime]
+    if len(rows) != len(METHODS) or {r["method"] for r in rows} != set(METHODS):
+        raise ValueError("Incomplete method comparison")
+    return [next(r for r in rows if r["method"] == m) for m in METHODS]
 
 
-def gantt(instance,schedule):
-    fig,ax=plt.subplots(figsize=(11,3.9),layout="constrained",facecolor="white")
-    palette=plt.get_cmap("tab20")
-    jobs=sorted(j.job_id for j in instance.jobs)
-    job_color={j:palette(i%20) for i,j in enumerate(jobs)}
-    positions={m:2-i for i,m in enumerate(MACHINES)}
-    for m in MACHINES:
-        y=positions[m]
-        for a,b in instance.downtime[m]:
-            ax.barh(y,b-a,left=a,height=.67,color="#F3C4C2",edgecolor="#B84E49",
-                    hatch="//",linewidth=.6,alpha=.85,zorder=1)
-    for j in schedule:
-        y=positions[j.machine]
-        ax.barh(y,j.end-j.start,left=j.start,height=.52,color=job_color[j.job_id],
-                edgecolor="white",linewidth=.8,zorder=3)
-        ax.text((j.start+j.end)/2,y,j.job_id,ha="center",va="center",
-                fontsize=8,color="#142031",zorder=4)
-    ax.set_yticks([positions[m] for m in MACHINES],MACHINES)
-    ax.set_xlabel("Benchmark time units")
-    ax.set_title("Feasible schedule and machine unavailability",loc="left",fontweight="semibold")
-    ax.grid(axis="x",alpha=.2);ax.set_axisbelow(True)
-    ax.spines[["top","right","left"]].set_visible(False)
-    ax.legend(handles=[Patch(facecolor="#3973AC",label="Job processing"),
-                       Patch(facecolor="#F3C4C2",edgecolor="#B84E49",hatch="//",label="Machine unavailable")],
-              loc="upper center",bbox_to_anchor=(.5,-.19),ncol=2,frameon=False)
-    ax.set_xlim(left=0)
-    return fig
+def make_task(config, instance, method, seed, regime):
+    if instance not in config["evaluation_instances"] or method not in METHODS or regime not in REGIMES:
+        raise ValueError("Invalid final run selection")
+    if method in REFERENCES:
+        return dict(instance=instance, method=method, seed=None, regime="reference")
+    if seed not in config["final_seeds"]:
+        raise ValueError("Invalid final seed")
+    return dict(instance=instance, method=method, seed=seed, regime=regime)
 
 
-def pareto_plot(frames,columns=OBJECTIVES):
-    fig,axes=plt.subplots(1,3,figsize=(12,4.2),layout="constrained",facecolor="white")
-    for ax,(i,j) in zip(axes,((0,1),(0,2),(1,2))):
-        for method,frame in frames.items():
-            ax.scatter(frame[columns[i]],frame[columns[j]],s=23,alpha=.72,
-                       color=COLORS[method],label=METHODS[method])
-        ax.set_xlabel(LABELS[i]);ax.set_ylabel(LABELS[j]);ax.grid(alpha=.18)
-        ax.spines[["top","right"]].set_visible(False)
-    axes[0].legend(frameon=False,fontsize=8)
-    fig.suptitle("Three-objective Pareto archive projections",fontweight="semibold")
-    return fig
+def load_frozen_run(folder, task, config):
+    """Verify selected checkpoint against the recorded search freeze and unseen plan."""
+    folder = Path(folder)
+    plan = read_json(folder/"final_plan.json")
+    freeze = read_json(folder/"search_frozen.json")
+    testplan = read_json(folder/"unseen_plan.json")
+    path = checkpoint_name(task)/"checkpoint.json"
+    key = file_hash(folder/path)
+    if (plan["config"] != config or freeze["status"] != "search_policies_frozen"
+            or freeze["final_plan_sha256"] != file_hash(folder/"final_plan.json")
+            or freeze["checkpoint_sha256"].get(str(path)) != key
+            or testplan["search_frozen_sha256"] != file_hash(folder/"search_frozen.json")):
+        raise ValueError("Final checkpoint provenance mismatch")
+    search = read_json(folder/path)
+    unseen = read_json(folder/"unseen_runs"/(task_id(task)+".json"))
+    if (search["task"] != task or unseen["task"] != task
+            or search["plan_hash"] != object_hash(plan)
+            or unseen["plan_hash"] != object_hash(testplan)
+            or unseen["search_checkpoint_sha256"] != key):
+        raise ValueError("Run identity mismatch")
+    p = {r["evaluation"]: r for r in search["pareto"]}
+    u = {r["evaluation"]: r for r in unseen["policies"]}
+    if set(p) != set(u) or len(p) != len(search["pareto"]) or len(u) != len(unseen["policies"]):
+        raise ValueError("Frozen policy coverage mismatch")
+    for i, row in p.items():
+        if (any(row[k] != u[i][k] for k in ("order","assignment"))
+                or any(row[k] != u[i]["search_"+k] for k in OBJECTIVE_NAMES)):
+            raise ValueError("Unseen policy differs from frozen search policy")
+    return search, unseen, plan, testplan
 
 
-def result_frame(result,instance):
-    return pd.DataFrame([{
-        "evaluation":p.evaluation,"generation":p.generation,
-        "order":json.dumps(p.chromosome.order),
-        "assignment":json.dumps(p.chromosome.assignment(instance),sort_keys=True),
-        **dict(zip(OBJECTIVES,p.objectives)),
-    } for p in result.pareto])
+def verified_benchmark(data, instance, partition, plan, testplan):
+    if partition == "search":
+        expected, source = plan["evaluation_search_input_sha256"], "search"
+        loader = load_benchmark
+    elif partition == "unseen":
+        expected, source = testplan["unseen_input_sha256"], "stress"
+        loader = load_unseen_benchmark
+    else:
+        raise ValueError("Invalid partition")
+    if any(expected.get(k) != v for k,v in input_hashes(data,[instance],source).items()):
+        raise ValueError("Scenario data changed since experiment")
+    return loader(instance, Path(data))
 
 
-def compromise(result,benchmark):
-    bounds=objective_bounds(benchmark)
-    instance=benchmark.scenarios[0][1]
-    return min(result.pareto,key=lambda p:(sum(normalise(p.objectives,bounds)),
-                                           p.chromosome.signature(instance),p.evaluation))
+def replay(benchmark, row):
+    """Replay one already selected policy; no candidates are proposed or ranked."""
+    order, assignment = json.loads(row["order"]), json.loads(row["assignment"])
+    fn = evaluate_policy if benchmark.partition == "search" else evaluate_frozen_policy
+    result = fn(benchmark, order, assignment)
+    if not all(isclose(x,row[k],rel_tol=1e-9,abs_tol=1e-8)
+               for k,x in zip(OBJECTIVE_NAMES,result.objectives)):
+        raise ValueError("Replayed objectives do not match the stored result")
+    if "tail_scenarios" in row and list(result.tail_scenario_ids) != row["tail_scenarios"]:
+        raise ValueError("Replayed risk scenarios do not match")
+    return result
 
 
-def result_hv(result,benchmark):
-    bounds=objective_bounds(benchmark)
-    return hypervolume([normalise(p.objectives,bounds) for p in result.pareto])
+def nominal_schedule(benchmark, row):
+    order, assignment = json.loads(row["order"]), json.loads(row["assignment"])
+    schedule = decode(benchmark.nominal,order,assignment)
+    validate_schedule(benchmark.nominal,schedule,order,assignment)
+    return schedule
+
+
+def scenario_rows(result):
+    return [dict(scenario=s.scenario_id,makespan=s.objectives[0],
+                 weighted_tardiness=s.objectives[1],
+                 tail=s.scenario_id in result.tail_scenario_ids) for s in result.scenarios]
