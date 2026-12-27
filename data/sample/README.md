@@ -1,14 +1,14 @@
-# Temporary synthetic dataset
+# Synthetic decoder fixture
 
-This is a manually constructed, fictional ten-job, three-machine instance for
-development and correctness testing only. It is not from the Mendeley benchmark,
-not a real factory record, and not suitable by itself for training Random Forest
-or evaluating generalisation.
+This manually constructed ten-job, three-machine instance is fictional.
+It is retained for the small `main.py` demonstration and unit tests only.
+It is not benchmark data and is not used to tune, train or evaluate the
+final experiment.
 
-- jobs.csv: one row per job. Times are abstract time units. A blank processing
-  time means the machine is ineligible; positive times mean eligible.
-- downtime.csv: one row per machine unavailability interval, half-open [start,end).
-- weight: positive priority multiplier used for weighted tardiness.
+- `jobs.csv`: job attributes and machine-specific processing durations.
+  Blank duration means ineligible; positive duration means eligible.
+- `downtime.csv`: half-open machine unavailability intervals [start,end).
+- Weight: job priority multiplier used in total weighted tardiness.
 
-Replace or supplement these files after the dataset decision. Keep the original
-source, documented transformation, licence and instance IDs for the final data.
+Time units are abstract. The final experiment uses benchmark-derived
+`data/processed/` and `data/scenarios/` instead.
