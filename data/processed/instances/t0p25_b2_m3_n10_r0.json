@@ -14,15 +14,21 @@
       "due_date": 124,
       "weight": 5,
       "processing_times": {
-        "M1": 57,
-        "M2": 57,
-        "M3": 57
+        "M1": 50.9979,
+        "M2": 53.6826,
+        "M3": 60.6879
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8947,
+        "M2": 0.9418,
+        "M3": 1.0647
+      },
+      "processing_time_derivation_seed": 17724897734114343088
     },
     {
       "job_id": "J02",
@@ -31,15 +37,21 @@
       "due_date": 122,
       "weight": 9,
       "processing_times": {
-        "M1": 69,
-        "M2": 69,
-        "M3": 69
+        "M1": 65.1153,
+        "M2": 65.136,
+        "M3": 60.0921
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9437,
+        "M2": 0.944,
+        "M3": 0.8709
+      },
+      "processing_time_derivation_seed": 8501268765593629146
     },
     {
       "job_id": "J03",
@@ -48,15 +60,21 @@
       "due_date": 99,
       "weight": 7,
       "processing_times": {
-        "M1": 71,
-        "M2": 71,
-        "M3": 71
+        "M1": 65.1283,
+        "M2": 61.2943,
+        "M3": 80.6915
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9173,
+        "M2": 0.8633,
+        "M3": 1.1365
+      },
+      "processing_time_derivation_seed": 10934909778405317266
     },
     {
       "job_id": "J04",
@@ -65,15 +83,21 @@
       "due_date": 127,
       "weight": 8,
       "processing_times": {
-        "M1": 81,
-        "M2": 81,
-        "M3": 81
+        "M1": 78.0192,
+        "M2": 70.4457,
+        "M3": 75.1356
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9632,
+        "M2": 0.8697,
+        "M3": 0.9276
+      },
+      "processing_time_derivation_seed": 9393871944155290819
     },
     {
       "job_id": "J05",
@@ -82,15 +106,21 @@
       "due_date": 134,
       "weight": 9,
       "processing_times": {
-        "M1": 72,
-        "M2": 72,
-        "M3": 72
+        "M1": 67.5072,
+        "M2": 84.744,
+        "M3": 78.84
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9376,
+        "M2": 1.177,
+        "M3": 1.095
+      },
+      "processing_time_derivation_seed": 12340817257959448090
     },
     {
       "job_id": "J06",
@@ -99,15 +129,21 @@
       "due_date": 185,
       "weight": 7,
       "processing_times": {
-        "M1": 88,
-        "M2": 88,
-        "M3": 88
+        "M1": 77.0352,
+        "M2": 77.21119999999999,
+        "M3": 70.5232
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8754,
+        "M2": 0.8774,
+        "M3": 0.8014
+      },
+      "processing_time_derivation_seed": 13064706634393043577
     },
     {
       "job_id": "J07",
@@ -116,15 +152,21 @@
       "due_date": 169,
       "weight": 3,
       "processing_times": {
-        "M1": 82,
-        "M2": 82,
-        "M3": 82
+        "M1": 93.5374,
+        "M2": 92.0532,
+        "M3": 83.9926
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1407,
+        "M2": 1.1226,
+        "M3": 1.0243
+      },
+      "processing_time_derivation_seed": 5975366211176135897
     },
     {
       "job_id": "J08",
@@ -133,15 +175,21 @@
       "due_date": 150,
       "weight": 5,
       "processing_times": {
-        "M1": 81,
-        "M2": 81,
-        "M3": 81
+        "M1": 91.50569999999999,
+        "M2": 86.994,
+        "M3": 68.1939
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1297,
+        "M2": 1.074,
+        "M3": 0.8419
+      },
+      "processing_time_derivation_seed": 12633226130240452623
     },
     {
       "job_id": "J09",
@@ -150,15 +198,21 @@
       "due_date": 91,
       "weight": 6,
       "processing_times": {
-        "M1": 44,
-        "M2": 44,
-        "M3": 44
+        "M1": 48.8708,
+        "M2": 36.1768,
+        "M3": 51.0048
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1107,
+        "M2": 0.8222,
+        "M3": 1.1592
+      },
+      "processing_time_derivation_seed": 11944139005371462097
     },
     {
       "job_id": "J10",
@@ -167,15 +221,21 @@
       "due_date": 98,
       "weight": 6,
       "processing_times": {
-        "M1": 76,
-        "M2": 76,
-        "M3": 76
+        "M1": 67.83,
+        "M2": 72.7548,
+        "M3": 68.9396
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8925,
+        "M2": 0.9573,
+        "M3": 0.9071
+      },
+      "processing_time_derivation_seed": 12206268303784201784
     }
   ],
   "machines": [
@@ -219,7 +279,15 @@
       "M3"
     ],
     "removed_machine": "M4",
-    "processing_time_model": "identical parallel machines; one original duration per job repeated across retained machines",
+    "processing_time_model": "derived unrelated parallel machines; original job duration multiplied by distinct seeded factors",
+    "processing_time_origin": "synthetic derivative of original benchmark duration, not measured per-machine data",
+    "processing_factor_range": [
+      0.8,
+      1.2
+    ],
+    "processing_factor_resolution": 0.0001,
+    "processing_base_seed": 20261225,
+    "processing_seed_method": "SHA-256 of base seed, instance ID, and job ID; first 8 bytes as big-endian integer",
     "eligibility_assumption": "all retained machines eligible"
   }
 }

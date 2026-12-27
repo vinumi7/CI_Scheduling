@@ -1,4 +1,8 @@
-"""Convert the supplied Xu (2025) archive into source-preserving three-machine instances."""
+"""Convert Xu (2025) benchmark data into derived unrelated-machine instances.
+
+Preserves original job attributes and retained calendars; machine-specific
+durations are reproducible synthetic derivatives, not measured benchmark data.
+"""
 from pathlib import Path
 from collections import Counter, defaultdict
 from io import BytesIO
@@ -7,7 +11,27 @@ import openpyxl
 
 SIZES=(10,30,50)
 MACHINES=('M1','M2','M3')
-SEED=20261224
+SEED=20261224  # Original split allocation; deliberately unchanged.
+PROCESSING_SEED=20261225
+FACTOR_SCALE=10000
+FACTOR_MIN=8000
+FACTOR_MAX=12000
+
+def derive_processing_times(jobs, instance_id):
+    """Assign distinct reproducible factors to each job's eligible machines."""
+    for job in jobs:
+        key=f"{PROCESSING_SEED}|{instance_id}|{job['job_id']}"
+        seed=int.from_bytes(hashlib.sha256(key.encode()).digest()[:8], 'big')
+        rng=random.Random(seed)
+        # Sample without replacement: the three factors must be distinct.
+        factors=dict(zip(MACHINES, (v/FACTOR_SCALE for v in
+                     rng.sample(range(FACTOR_MIN, FACTOR_MAX+1), len(MACHINES)))))
+        job['processing_time_factors']=factors
+        job['processing_times']={m:job['processing_time']*factors[m] for m in MACHINES}
+        job['processing_time_derivation_seed']=seed
+        if len(set(job['processing_times'].values())) != len(MACHINES):
+            raise ValueError(f"Machine durations are not distinct: {instance_id} {job['job_id']}")
+
 
 def display_path(s):
     try:
@@ -97,12 +121,13 @@ def convert(source, output):
             jp,cp=paths['job_information'],paths['unavalibilitytime']
             jobs,cal=parse(z,jp,cp,n)
             instance_id=f't{theta.replace(".","p")}_b{beta.replace(".","p")}_m3_n{n}_r{rep}'
+            derive_processing_times(jobs,instance_id)
             kept=[dict(machine_id=m,unavailable_intervals=cal[i]) for i,m in enumerate(MACHINES)]
-            provenance=dict(dataset='Xu (2025), Instance data and solution details, V2',doi='10.17632/7stfkg3fvg.2',license='CC BY 4.0',job_file=display_path(jp),calendar_file=display_path(cp),job_sha256=hashlib.sha256(z.read(jp)).hexdigest(),calendar_sha256=hashlib.sha256(z.read(cp)).hexdigest(),source_machine_count=4,retained_machines=list(MACHINES),removed_machine='M4',processing_time_model='identical parallel machines; one original duration per job repeated across retained machines',eligibility_assumption='all retained machines eligible')
+            provenance=dict(dataset='Xu (2025), Instance data and solution details, V2',doi='10.17632/7stfkg3fvg.2',license='CC BY 4.0',job_file=display_path(jp),calendar_file=display_path(cp),job_sha256=hashlib.sha256(z.read(jp)).hexdigest(),calendar_sha256=hashlib.sha256(z.read(cp)).hexdigest(),source_machine_count=4,retained_machines=list(MACHINES),removed_machine='M4',processing_time_model='derived unrelated parallel machines; original job duration multiplied by distinct seeded factors',processing_time_origin='synthetic derivative of original benchmark duration, not measured per-machine data',processing_factor_range=[FACTOR_MIN/FACTOR_SCALE,FACTOR_MAX/FACTOR_SCALE],processing_factor_resolution=1/FACTOR_SCALE,processing_base_seed=PROCESSING_SEED,processing_seed_method='SHA-256 of base seed, instance ID, and job ID; first 8 bytes as big-endian integer',eligibility_assumption='all retained machines eligible')
             obj=dict(instance_id=instance_id,theta=float(theta),beta=float(beta),replicate=rep,split=splits[key],num_jobs=n,num_machines=3,jobs=jobs,machines=kept,provenance=provenance)
             (output/'instances'/f'{instance_id}.json').write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
             records.append(dict(instance_id=instance_id,theta=theta,beta=beta,replicate=rep,split=splits[key],num_jobs=n,num_machines=3,retained_intervals=sum(map(len,cal[:3])),removed_m4_intervals=len(cal[3]),job_file=display_path(jp),calendar_file=display_path(cp),job_sha256=provenance['job_sha256'],calendar_sha256=provenance['calendar_sha256']))
-            for j in jobs:job_records.append(dict(instance_id=instance_id,job_id=j['job_id'],processing_time=j['processing_time'],release_time=j['release_time'],due_date=j['due_date'],weight=j['weight'],p_M1=j['processing_time'],p_M2=j['processing_time'],p_M3=j['processing_time']))
+            for j in jobs:job_records.append(dict(instance_id=instance_id,job_id=j['job_id'],processing_time=j['processing_time'],release_time=j['release_time'],due_date=j['due_date'],weight=j['weight'],p_M1=j['processing_times']['M1'],p_M2=j['processing_times']['M2'],p_M3=j['processing_times']['M3'],factor_M1=j['processing_time_factors']['M1'],factor_M2=j['processing_time_factors']['M2'],factor_M3=j['processing_time_factors']['M3'],processing_time_origin='derived',processing_time_derivation_seed=j['processing_time_derivation_seed']))
             for m in kept:
                 machine_records.append(dict(instance_id=instance_id,machine_id=m['machine_id'],downtime_count=len(m['unavailable_intervals'])))
                 for order,iv in enumerate(m['unavailable_intervals'],1):
@@ -117,7 +142,11 @@ def convert(source, output):
             'instances_by_size':{str(n):sum(r['num_jobs']==n for r in records) for n in SIZES},
             'splits_by_size':{str(n):dict(Counter(r['split'] for r in records if r['num_jobs']==n)) for n in SIZES},
             'validation':'All selected source job and machine files parsed; original four-machine counts and duration arithmetic checked; no overlaps; all selected instances passed.',
-            'scope':'Derived instances, not original benchmark results; no synthetic processing times or disruption scenarios generated.'
+            'split_seed':SEED,
+            'processing_base_seed':PROCESSING_SEED,
+            'processing_factor_range':[FACTOR_MIN/FACTOR_SCALE,FACTOR_MAX/FACTOR_SCALE],
+            'processing_factor_resolution':1/FACTOR_SCALE,
+            'scope':'Derived unrelated-machine instances, not original benchmark results. Original job attributes and retained downtime preserved. Machine-specific durations are synthetic derivatives; scenario uncertainty is generated separately.'
         }
         (output/'validation_summary.json').write_text(json.dumps(summary,indent=2)+'\n')
         print(json.dumps(summary,indent=2))

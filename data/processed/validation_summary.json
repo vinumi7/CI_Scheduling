@@ -27,5 +27,12 @@
     }
   },
   "validation": "All selected source job and machine files parsed; original four-machine counts and duration arithmetic checked; no overlaps; all selected instances passed.",
-  "scope": "Derived instances, not original benchmark results; no synthetic processing times or disruption scenarios generated."
+  "split_seed": 20261224,
+  "processing_base_seed": 20261225,
+  "processing_factor_range": [
+    0.8,
+    1.2
+  ],
+  "processing_factor_resolution": 0.0001,
+  "scope": "Derived unrelated-machine instances, not original benchmark results. Original job attributes and retained downtime preserved. Machine-specific durations are synthetic derivatives; scenario uncertainty is generated separately."
 }

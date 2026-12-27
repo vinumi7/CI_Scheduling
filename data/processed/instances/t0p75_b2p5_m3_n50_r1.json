@@ -14,15 +14,21 @@
       "due_date": 49,
       "weight": 2,
       "processing_times": {
-        "M1": 15,
-        "M2": 15,
-        "M3": 15
+        "M1": 15.4965,
+        "M2": 15.652500000000002,
+        "M3": 13.0755
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0331,
+        "M2": 1.0435,
+        "M3": 0.8717
+      },
+      "processing_time_derivation_seed": 10502736264573235143
     },
     {
       "job_id": "J02",
@@ -31,15 +37,21 @@
       "due_date": 454,
       "weight": 7,
       "processing_times": {
-        "M1": 58,
-        "M2": 58,
-        "M3": 58
+        "M1": 52.2348,
+        "M2": 58.087,
+        "M3": 47.4788
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9006,
+        "M2": 1.0015,
+        "M3": 0.8186
+      },
+      "processing_time_derivation_seed": 3913434540312664112
     },
     {
       "job_id": "J03",
@@ -48,15 +60,21 @@
       "due_date": 278,
       "weight": 2,
       "processing_times": {
-        "M1": 33,
-        "M2": 33,
-        "M3": 33
+        "M1": 38.2503,
+        "M2": 29.7924,
+        "M3": 26.9313
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1591,
+        "M2": 0.9028,
+        "M3": 0.8161
+      },
+      "processing_time_derivation_seed": 18367267487244208587
     },
     {
       "job_id": "J04",
@@ -65,15 +83,21 @@
       "due_date": 442,
       "weight": 5,
       "processing_times": {
-        "M1": 62,
-        "M2": 62,
-        "M3": 62
+        "M1": 71.30619999999999,
+        "M2": 53.4874,
+        "M3": 58.0134
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1501,
+        "M2": 0.8627,
+        "M3": 0.9357
+      },
+      "processing_time_derivation_seed": 13967935807916308272
     },
     {
       "job_id": "J05",
@@ -82,15 +106,21 @@
       "due_date": 427,
       "weight": 2,
       "processing_times": {
-        "M1": 95,
-        "M2": 95,
-        "M3": 95
+        "M1": 83.0585,
+        "M2": 111.18800000000002,
+        "M3": 100.5765
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8743,
+        "M2": 1.1704,
+        "M3": 1.0587
+      },
+      "processing_time_derivation_seed": 4995621297356821575
     },
     {
       "job_id": "J06",
@@ -99,15 +129,21 @@
       "due_date": 431,
       "weight": 3,
       "processing_times": {
-        "M1": 17,
-        "M2": 17,
-        "M3": 17
+        "M1": 17.3162,
+        "M2": 19.133499999999998,
+        "M3": 19.2508
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0186,
+        "M2": 1.1255,
+        "M3": 1.1324
+      },
+      "processing_time_derivation_seed": 1986915435638743471
     },
     {
       "job_id": "J07",
@@ -116,15 +152,21 @@
       "due_date": 473,
       "weight": 5,
       "processing_times": {
-        "M1": 78,
-        "M2": 78,
-        "M3": 78
+        "M1": 66.1986,
+        "M2": 68.0316,
+        "M3": 80.59740000000001
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8487,
+        "M2": 0.8722,
+        "M3": 1.0333
+      },
+      "processing_time_derivation_seed": 14979932200269299251
     },
     {
       "job_id": "J08",
@@ -133,15 +175,21 @@
       "due_date": 362,
       "weight": 3,
       "processing_times": {
-        "M1": 59,
-        "M2": 59,
-        "M3": 59
+        "M1": 57.253600000000006,
+        "M2": 57.879,
+        "M3": 50.574799999999996
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9704,
+        "M2": 0.981,
+        "M3": 0.8572
+      },
+      "processing_time_derivation_seed": 5529875956659332552
     },
     {
       "job_id": "J09",
@@ -150,15 +198,21 @@
       "due_date": 206,
       "weight": 5,
       "processing_times": {
-        "M1": 94,
-        "M2": 94,
-        "M3": 94
+        "M1": 95.2502,
+        "M2": 106.7088,
+        "M3": 89.9298
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0133,
+        "M2": 1.1352,
+        "M3": 0.9567
+      },
+      "processing_time_derivation_seed": 16694085869132235752
     },
     {
       "job_id": "J10",
@@ -167,15 +221,21 @@
       "due_date": 536,
       "weight": 2,
       "processing_times": {
-        "M1": 77,
-        "M2": 77,
-        "M3": 77
+        "M1": 73.5658,
+        "M2": 86.7867,
+        "M3": 74.1279
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9554,
+        "M2": 1.1271,
+        "M3": 0.9627
+      },
+      "processing_time_derivation_seed": 5986949017212365913
     },
     {
       "job_id": "J11",
@@ -184,15 +244,21 @@
       "due_date": 137,
       "weight": 8,
       "processing_times": {
-        "M1": 49,
-        "M2": 49,
-        "M3": 49
+        "M1": 48.235600000000005,
+        "M2": 58.1924,
+        "M3": 58.716699999999996
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9844,
+        "M2": 1.1876,
+        "M3": 1.1983
+      },
+      "processing_time_derivation_seed": 16656400467609559125
     },
     {
       "job_id": "J12",
@@ -201,15 +267,21 @@
       "due_date": 132,
       "weight": 8,
       "processing_times": {
-        "M1": 7,
-        "M2": 7,
-        "M3": 7
+        "M1": 7.5593,
+        "M2": 6.734,
+        "M3": 6.5765
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0799,
+        "M2": 0.962,
+        "M3": 0.9395
+      },
+      "processing_time_derivation_seed": 483178685059764095
     },
     {
       "job_id": "J13",
@@ -218,15 +290,21 @@
       "due_date": 104,
       "weight": 1,
       "processing_times": {
-        "M1": 7,
-        "M2": 7,
-        "M3": 7
+        "M1": 5.6371,
+        "M2": 7.9758,
+        "M3": 8.333499999999999
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8053,
+        "M2": 1.1394,
+        "M3": 1.1905
+      },
+      "processing_time_derivation_seed": 12110271231518209437
     },
     {
       "job_id": "J14",
@@ -235,15 +313,21 @@
       "due_date": 298,
       "weight": 4,
       "processing_times": {
-        "M1": 78,
-        "M2": 78,
-        "M3": 78
+        "M1": 76.3542,
+        "M2": 74.59140000000001,
+        "M3": 78.09360000000001
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9789,
+        "M2": 0.9563,
+        "M3": 1.0012
+      },
+      "processing_time_derivation_seed": 9090128728377315710
     },
     {
       "job_id": "J15",
@@ -252,15 +336,21 @@
       "due_date": 155,
       "weight": 7,
       "processing_times": {
-        "M1": 15,
-        "M2": 15,
-        "M3": 15
+        "M1": 12.765,
+        "M2": 12.498000000000001,
+        "M3": 13.821
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.851,
+        "M2": 0.8332,
+        "M3": 0.9214
+      },
+      "processing_time_derivation_seed": 13690941953669714203
     },
     {
       "job_id": "J16",
@@ -269,15 +359,21 @@
       "due_date": 476,
       "weight": 3,
       "processing_times": {
-        "M1": 98,
-        "M2": 98,
-        "M3": 98
+        "M1": 91.5908,
+        "M2": 92.2768,
+        "M3": 105.2814
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9346,
+        "M2": 0.9416,
+        "M3": 1.0743
+      },
+      "processing_time_derivation_seed": 910761139900117243
     },
     {
       "job_id": "J17",
@@ -286,15 +382,21 @@
       "due_date": 305,
       "weight": 3,
       "processing_times": {
-        "M1": 40,
-        "M2": 40,
-        "M3": 40
+        "M1": 34.844,
+        "M2": 45.076,
+        "M3": 39.156
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8711,
+        "M2": 1.1269,
+        "M3": 0.9789
+      },
+      "processing_time_derivation_seed": 10530248127246961582
     },
     {
       "job_id": "J18",
@@ -303,15 +405,21 @@
       "due_date": 142,
       "weight": 1,
       "processing_times": {
-        "M1": 30,
-        "M2": 30,
-        "M3": 30
+        "M1": 28.485,
+        "M2": 28.569000000000003,
+        "M3": 28.992
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9495,
+        "M2": 0.9523,
+        "M3": 0.9664
+      },
+      "processing_time_derivation_seed": 2905168467626578053
     },
     {
       "job_id": "J19",
@@ -320,15 +428,21 @@
       "due_date": 182,
       "weight": 5,
       "processing_times": {
-        "M1": 28,
-        "M2": 28,
-        "M3": 28
+        "M1": 29.3384,
+        "M2": 25.9224,
+        "M3": 23.996
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0478,
+        "M2": 0.9258,
+        "M3": 0.857
+      },
+      "processing_time_derivation_seed": 198137677765076789
     },
     {
       "job_id": "J20",
@@ -337,15 +451,21 @@
       "due_date": 512,
       "weight": 9,
       "processing_times": {
-        "M1": 92,
-        "M2": 92,
-        "M3": 92
+        "M1": 95.5604,
+        "M2": 95.93759999999999,
+        "M3": 108.008
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0387,
+        "M2": 1.0428,
+        "M3": 1.174
+      },
+      "processing_time_derivation_seed": 13385579577710179289
     },
     {
       "job_id": "J21",
@@ -354,15 +474,21 @@
       "due_date": 297,
       "weight": 5,
       "processing_times": {
-        "M1": 19,
-        "M2": 19,
-        "M3": 19
+        "M1": 17.0905,
+        "M2": 18.2381,
+        "M3": 22.3535
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8995,
+        "M2": 0.9599,
+        "M3": 1.1765
+      },
+      "processing_time_derivation_seed": 6705359174634916044
     },
     {
       "job_id": "J22",
@@ -371,15 +497,21 @@
       "due_date": 95,
       "weight": 9,
       "processing_times": {
-        "M1": 16,
-        "M2": 16,
-        "M3": 16
+        "M1": 14.0848,
+        "M2": 15.8112,
+        "M3": 19.1952
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8803,
+        "M2": 0.9882,
+        "M3": 1.1997
+      },
+      "processing_time_derivation_seed": 8163215677126528345
     },
     {
       "job_id": "J23",
@@ -388,15 +520,21 @@
       "due_date": 447,
       "weight": 7,
       "processing_times": {
-        "M1": 83,
-        "M2": 83,
-        "M3": 83
+        "M1": 79.42269999999999,
+        "M2": 73.123,
+        "M3": 98.12259999999999
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9569,
+        "M2": 0.881,
+        "M3": 1.1822
+      },
+      "processing_time_derivation_seed": 10895509859740999543
     },
     {
       "job_id": "J24",
@@ -405,15 +543,21 @@
       "due_date": 461,
       "weight": 8,
       "processing_times": {
-        "M1": 90,
-        "M2": 90,
-        "M3": 90
+        "M1": 73.17,
+        "M2": 104.508,
+        "M3": 92.16
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.813,
+        "M2": 1.1612,
+        "M3": 1.024
+      },
+      "processing_time_derivation_seed": 5250983541724489696
     },
     {
       "job_id": "J25",
@@ -422,15 +566,21 @@
       "due_date": 469,
       "weight": 6,
       "processing_times": {
-        "M1": 79,
-        "M2": 79,
-        "M3": 79
+        "M1": 80.8091,
+        "M2": 70.5233,
+        "M3": 79.93220000000001
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0229,
+        "M2": 0.8927,
+        "M3": 1.0118
+      },
+      "processing_time_derivation_seed": 3781736358981214330
     },
     {
       "job_id": "J26",
@@ -439,15 +589,21 @@
       "due_date": 473,
       "weight": 2,
       "processing_times": {
-        "M1": 63,
-        "M2": 63,
-        "M3": 63
+        "M1": 62.2881,
+        "M2": 57.8907,
+        "M3": 56.9205
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9887,
+        "M2": 0.9189,
+        "M3": 0.9035
+      },
+      "processing_time_derivation_seed": 13736180784291282644
     },
     {
       "job_id": "J27",
@@ -456,15 +612,21 @@
       "due_date": 140,
       "weight": 3,
       "processing_times": {
-        "M1": 21,
-        "M2": 21,
-        "M3": 21
+        "M1": 17.5476,
+        "M2": 22.039500000000004,
+        "M3": 24.9102
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8356,
+        "M2": 1.0495,
+        "M3": 1.1862
+      },
+      "processing_time_derivation_seed": 15827490418462612228
     },
     {
       "job_id": "J28",
@@ -473,15 +635,21 @@
       "due_date": 101,
       "weight": 3,
       "processing_times": {
-        "M1": 51,
-        "M2": 51,
-        "M3": 51
+        "M1": 43.987500000000004,
+        "M2": 60.82260000000001,
+        "M3": 54.6771
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8625,
+        "M2": 1.1926,
+        "M3": 1.0721
+      },
+      "processing_time_derivation_seed": 6338541208121705906
     },
     {
       "job_id": "J29",
@@ -490,15 +658,21 @@
       "due_date": 320,
       "weight": 8,
       "processing_times": {
-        "M1": 2,
-        "M2": 2,
-        "M3": 2
+        "M1": 2.1652,
+        "M2": 2.0384,
+        "M3": 1.8714
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0826,
+        "M2": 1.0192,
+        "M3": 0.9357
+      },
+      "processing_time_derivation_seed": 7876314361243178951
     },
     {
       "job_id": "J30",
@@ -507,15 +681,21 @@
       "due_date": 139,
       "weight": 8,
       "processing_times": {
-        "M1": 58,
-        "M2": 58,
-        "M3": 58
+        "M1": 60.9174,
+        "M2": 51.9854,
+        "M3": 55.9526
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0503,
+        "M2": 0.8963,
+        "M3": 0.9647
+      },
+      "processing_time_derivation_seed": 8977164896710275565
     },
     {
       "job_id": "J31",
@@ -524,15 +704,21 @@
       "due_date": 211,
       "weight": 6,
       "processing_times": {
-        "M1": 93,
-        "M2": 93,
-        "M3": 93
+        "M1": 82.956,
+        "M2": 103.6764,
+        "M3": 107.2569
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.892,
+        "M2": 1.1148,
+        "M3": 1.1533
+      },
+      "processing_time_derivation_seed": 7955785311314657658
     },
     {
       "job_id": "J32",
@@ -541,15 +727,21 @@
       "due_date": 137,
       "weight": 2,
       "processing_times": {
-        "M1": 4,
-        "M2": 4,
-        "M3": 4
+        "M1": 4.5968,
+        "M2": 3.2088,
+        "M3": 4.2852
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1492,
+        "M2": 0.8022,
+        "M3": 1.0713
+      },
+      "processing_time_derivation_seed": 16937754042179641517
     },
     {
       "job_id": "J33",
@@ -558,15 +750,21 @@
       "due_date": 167,
       "weight": 4,
       "processing_times": {
-        "M1": 33,
-        "M2": 33,
-        "M3": 33
+        "M1": 28.5747,
+        "M2": 29.7429,
+        "M3": 27.083099999999998
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8659,
+        "M2": 0.9013,
+        "M3": 0.8207
+      },
+      "processing_time_derivation_seed": 4423302484860223410
     },
     {
       "job_id": "J34",
@@ -575,15 +773,21 @@
       "due_date": 127,
       "weight": 1,
       "processing_times": {
-        "M1": 8,
-        "M2": 8,
-        "M3": 8
+        "M1": 8.9504,
+        "M2": 7.5784,
+        "M3": 6.5328
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1188,
+        "M2": 0.9473,
+        "M3": 0.8166
+      },
+      "processing_time_derivation_seed": 603225943978650067
     },
     {
       "job_id": "J35",
@@ -592,15 +796,21 @@
       "due_date": 378,
       "weight": 6,
       "processing_times": {
-        "M1": 38,
-        "M2": 38,
-        "M3": 38
+        "M1": 37.1222,
+        "M2": 43.2896,
+        "M3": 38.205200000000005
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9769,
+        "M2": 1.1392,
+        "M3": 1.0054
+      },
+      "processing_time_derivation_seed": 9133847022426967411
     },
     {
       "job_id": "J36",
@@ -609,15 +819,21 @@
       "due_date": 279,
       "weight": 4,
       "processing_times": {
-        "M1": 86,
-        "M2": 86,
-        "M3": 86
+        "M1": 101.4456,
+        "M2": 73.6848,
+        "M3": 77.5462
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1796,
+        "M2": 0.8568,
+        "M3": 0.9017
+      },
+      "processing_time_derivation_seed": 15211655791575649816
     },
     {
       "job_id": "J37",
@@ -626,15 +842,21 @@
       "due_date": 110,
       "weight": 2,
       "processing_times": {
-        "M1": 30,
-        "M2": 30,
-        "M3": 30
+        "M1": 30.159000000000002,
+        "M2": 26.901000000000003,
+        "M3": 35.349
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0053,
+        "M2": 0.8967,
+        "M3": 1.1783
+      },
+      "processing_time_derivation_seed": 8357344225485276813
     },
     {
       "job_id": "J38",
@@ -643,15 +865,21 @@
       "due_date": 199,
       "weight": 6,
       "processing_times": {
-        "M1": 72,
-        "M2": 72,
-        "M3": 72
+        "M1": 82.0368,
+        "M2": 59.0832,
+        "M3": 63.424800000000005
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1394,
+        "M2": 0.8206,
+        "M3": 0.8809
+      },
+      "processing_time_derivation_seed": 2181975882341833569
     },
     {
       "job_id": "J39",
@@ -660,15 +888,21 @@
       "due_date": 323,
       "weight": 2,
       "processing_times": {
-        "M1": 58,
-        "M2": 58,
-        "M3": 58
+        "M1": 46.5044,
+        "M2": 59.948800000000006,
+        "M3": 64.4554
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.8018,
+        "M2": 1.0336,
+        "M3": 1.1113
+      },
+      "processing_time_derivation_seed": 8800347179620329695
     },
     {
       "job_id": "J40",
@@ -677,15 +911,21 @@
       "due_date": 146,
       "weight": 5,
       "processing_times": {
-        "M1": 60,
-        "M2": 60,
-        "M3": 60
+        "M1": 56.82,
+        "M2": 48.078,
+        "M3": 50.099999999999994
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.947,
+        "M2": 0.8013,
+        "M3": 0.835
+      },
+      "processing_time_derivation_seed": 1264099505871136394
     },
     {
       "job_id": "J41",
@@ -694,15 +934,21 @@
       "due_date": 378,
       "weight": 6,
       "processing_times": {
-        "M1": 4,
-        "M2": 4,
-        "M3": 4
+        "M1": 4.736,
+        "M2": 3.8972,
+        "M3": 4.2032
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.184,
+        "M2": 0.9743,
+        "M3": 1.0508
+      },
+      "processing_time_derivation_seed": 4706530807465525741
     },
     {
       "job_id": "J42",
@@ -711,15 +957,21 @@
       "due_date": 177,
       "weight": 4,
       "processing_times": {
-        "M1": 72,
-        "M2": 72,
-        "M3": 72
+        "M1": 65.124,
+        "M2": 84.99600000000001,
+        "M3": 64.8216
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9045,
+        "M2": 1.1805,
+        "M3": 0.9003
+      },
+      "processing_time_derivation_seed": 2597193285020494348
     },
     {
       "job_id": "J43",
@@ -728,15 +980,21 @@
       "due_date": 150,
       "weight": 3,
       "processing_times": {
-        "M1": 44,
-        "M2": 44,
-        "M3": 44
+        "M1": 40.1104,
+        "M2": 49.099599999999995,
+        "M3": 50.8112
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9116,
+        "M2": 1.1159,
+        "M3": 1.1548
+      },
+      "processing_time_derivation_seed": 8473676873231403166
     },
     {
       "job_id": "J44",
@@ -745,15 +1003,21 @@
       "due_date": 174,
       "weight": 4,
       "processing_times": {
-        "M1": 34,
-        "M2": 34,
-        "M3": 34
+        "M1": 33.333600000000004,
+        "M2": 29.053,
+        "M3": 39.6678
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9804,
+        "M2": 0.8545,
+        "M3": 1.1667
+      },
+      "processing_time_derivation_seed": 3056798574677468262
     },
     {
       "job_id": "J45",
@@ -762,15 +1026,21 @@
       "due_date": 554,
       "weight": 4,
       "processing_times": {
-        "M1": 67,
-        "M2": 67,
-        "M3": 67
+        "M1": 60.9767,
+        "M2": 68.5142,
+        "M3": 55.1812
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 0.9101,
+        "M2": 1.0226,
+        "M3": 0.8236
+      },
+      "processing_time_derivation_seed": 5003082583956427404
     },
     {
       "job_id": "J46",
@@ -779,15 +1049,21 @@
       "due_date": 156,
       "weight": 5,
       "processing_times": {
-        "M1": 34,
-        "M2": 34,
-        "M3": 34
+        "M1": 40.035,
+        "M2": 37.247,
+        "M3": 34.153
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1775,
+        "M2": 1.0955,
+        "M3": 1.0045
+      },
+      "processing_time_derivation_seed": 11375974277056335720
     },
     {
       "job_id": "J47",
@@ -796,15 +1072,21 @@
       "due_date": 96,
       "weight": 9,
       "processing_times": {
-        "M1": 2,
-        "M2": 2,
-        "M3": 2
+        "M1": 2.2414,
+        "M2": 1.8366,
+        "M3": 2.0864
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1207,
+        "M2": 0.9183,
+        "M3": 1.0432
+      },
+      "processing_time_derivation_seed": 1033099270850137120
     },
     {
       "job_id": "J48",
@@ -813,15 +1095,21 @@
       "due_date": 364,
       "weight": 8,
       "processing_times": {
-        "M1": 6,
-        "M2": 6,
-        "M3": 6
+        "M1": 6.488999999999999,
+        "M2": 6.683399999999999,
+        "M3": 5.8896
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0815,
+        "M2": 1.1139,
+        "M3": 0.9816
+      },
+      "processing_time_derivation_seed": 3018408070866947620
     },
     {
       "job_id": "J49",
@@ -830,15 +1118,21 @@
       "due_date": 100,
       "weight": 4,
       "processing_times": {
-        "M1": 19,
-        "M2": 19,
-        "M3": 19
+        "M1": 22.3155,
+        "M2": 19.3686,
+        "M3": 17.8353
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.1745,
+        "M2": 1.0194,
+        "M3": 0.9387
+      },
+      "processing_time_derivation_seed": 8364243504211133337
     },
     {
       "job_id": "J50",
@@ -847,15 +1141,21 @@
       "due_date": 343,
       "weight": 9,
       "processing_times": {
-        "M1": 4,
-        "M2": 4,
-        "M3": 4
+        "M1": 4.1424,
+        "M2": 4.1652,
+        "M3": 3.4904
       },
       "eligible_machines": [
         "M1",
         "M2",
         "M3"
-      ]
+      ],
+      "processing_time_factors": {
+        "M1": 1.0356,
+        "M2": 1.0413,
+        "M3": 0.8726
+      },
+      "processing_time_derivation_seed": 2564197879696599987
     }
   ],
   "machines": [
@@ -920,7 +1220,15 @@
       "M3"
     ],
     "removed_machine": "M4",
-    "processing_time_model": "identical parallel machines; one original duration per job repeated across retained machines",
+    "processing_time_model": "derived unrelated parallel machines; original job duration multiplied by distinct seeded factors",
+    "processing_time_origin": "synthetic derivative of original benchmark duration, not measured per-machine data",
+    "processing_factor_range": [
+      0.8,
+      1.2
+    ],
+    "processing_factor_resolution": 0.0001,
+    "processing_base_seed": 20261225,
+    "processing_seed_method": "SHA-256 of base seed, instance ID, and job ID; first 8 bytes as big-endian integer",
     "eligibility_assumption": "all retained machines eligible"
   }
 }
